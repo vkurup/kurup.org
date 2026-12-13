@@ -1,7 +1,7 @@
 baseURL = "https://kurup.com/"
 languageCode = "en-us"
 title = "Vinod Kurup"
-theme = ["vinod", "Hugo-Octopress"]
+theme = "kurup"
 pygmentscodefences = true
 pygmentsStyle = "solarized-dark"
 disqusShortname = "vkurup"
