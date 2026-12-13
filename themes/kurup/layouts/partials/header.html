@@ -6,15 +6,10 @@
     <!-- added from octo -->
     <meta name="viewport" content="width=device-width,minimum-scale=1,maximum-scale=1">
 
-    {{ if not .Site.Params.disableGoogleFonts }}
-    <!-- if local Google fonts are enabled -->
-    {{ if not .Site.Params.remoteFonts }}
+    <!-- self-hosted fonts -->
+    <link rel="preload" href="/fonts/quattrocento-400.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/fonts/quattrocento-sans-400.woff2" as="font" type="font/woff2" crossorigin>
     <link href="/css/fonts.css" rel="stylesheet" type="text/css">
-    {{ else }}
-    <link href="//fonts.googleapis.com/css?family=Quattrocento:regular,italic,bold,bolditalic" rel="stylesheet" type="text/css">
-    <link href="//fonts.googleapis.com/css?family=Quattrocento+Sans:regular,italic,bold,bolditalic" rel="stylesheet" type="text/css">
-    {{ end }}
-    {{ end }}
 
     <!-- goes into the title bar -->
     <title>{{ .Title }}</title>
@@ -28,11 +23,6 @@
     <link rel="stylesheet" href="{{ . }}">
     {{ end }}
 
-    {{ if not .Site.Params.fontAwesome }}
-    <link rel="stylesheet" href="/css/fork-awesome.min.css">
-    {{ else }}
-    <link rel="stylesheet" href="//maxcdn.bootstrapcdn.com/font-awesome/4.6.3/css/font-awesome.min.css">
-    {{ end }}
 
     <!-- Icons -->
     <link href="{{ "/favicon.ico" }}" rel="icon">
