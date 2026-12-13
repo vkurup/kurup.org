@@ -57,7 +57,7 @@ Tasks:
 - [x] `C-c b` → `vk/blog-new-post`: ask for the title, choose categories (read from
       existing posts' front matter each time), write
       `content/post/YYYY-MM-DD-slug.markdown` with `date`/`title`/`categories`, open it.
-- [ ] `vk/blog-copy-review`: copy the current book review to the clipboard as plain
+- [x] `vk/blog-copy-review`: copy the current book review to the clipboard as plain
       text ending in "Originally posted at <link>", for pasting into a book site
       (see #5).
 - [ ] Maybe: trim the category list (~25 in common use, a long tail of single uses).
