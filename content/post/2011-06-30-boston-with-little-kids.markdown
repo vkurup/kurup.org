@@ -22,7 +22,7 @@ but it was little things... Bathrooms are "broken" in every fast food
 restaurant. Restaurants have arcane rules: "No, we only do takeout
 after 3PM" or "Cash Only - there's an ATM over there". Customer
 service people must be groomed to be rude. We're members of the
-(AWESOME!)  [Durham Museum of Life and Science](http://www.ncmls.org/)
+(AWESOME!)  [Durham Museum of Life and Science](https://web.archive.org/web/20090907095315/http://www.ncmls.org/)
 which gives us free entry to science museums around the country, so we
 walked up to the Members desk at Boston's version (Museum of Science)
 and promptly got lectured about how we weren't really members and next
@@ -49,7 +49,7 @@ add, please leave a comment or point to your blog.
 - Walking the streets and seeing all kinds of vehicles: Taxis, buses,
   trolleys, Ducks, police cars, and most excitingly, Minivans!.
   <img class="inset" src="/images/boston-with-little-kids/IMG_1819.JPG" height="300" width="400" />
-- [Mapparium](http://www.marybakereddylibrary.org/exhibits/mapparium) at Mary Baker Eddy Library:
+- [Mapparium](https://web.archive.org/web/20110629192714/http://www.marybakereddylibrary.org/exhibits/mapparium) at Mary Baker Eddy Library:
   Kavi talked about this a lot for the rest of the trip, but at the
   time didn't seem all that impressed by it. He was intrigued by the
   fact that I wasn't allowed to take pictures inside it. He also liked
@@ -90,7 +90,7 @@ add, please leave a comment or point to your blog.
   4th :-)
 - [Museum of Science](http://www.mos.org/):
   Aside from the annoying registration employee, this was fun. The
-  [Discovery   Center](http://www.mos.org/exhibits_shows/current_exhibits&d=233)
+  [Discovery   Center](https://web.archive.org/web/20110903231228/http://www.mos.org/exhibits_shows/current_exhibits&d=233)
   didn't open for an hour, so we explored the regular museum
   first. Most of it was above Kavi and Anika's age level, so they were
   getting bored/overwhelmed. The Discovery Center was better, though we
@@ -98,7 +98,7 @@ add, please leave a comment or point to your blog.
   our stay. Kavi's favorite thing was watching the pneumatic tube
   system. The volunteers up there were really engaging as well. <br>
   <img class="inset" src="/images/boston-with-little-kids/IMG_1864.JPG" height="400" width="300" />
-- [Children's Museum](http://www.bostonkids.org/exhibits.html):
+- [Children's Museum](https://web.archive.org/web/20110623033556/http://www.bostonkids.org/exhibits.html):
   The museum with the "rabbit sitting on top" and the big milk
   bottle on the side. Predictably loved by Kavi and Anika.
 - [New England Aquarium](http://www.neaq.org):
@@ -167,7 +167,7 @@ add, please leave a comment or point to your blog.
   remember it being, but that might be because Mala is just an amazing
   cook, so my standards have risen. <br>
   <img class="inset" src="/images/boston-with-little-kids/IMG_1835.JPG" height="300" width="400" />
-- [Parish Cafe](http://www.parishcafe.com/index2.html):
+- [Parish Cafe](https://web.archive.org/web/20110630093421/http://www.parishcafe.com/index2.html):
   Sandwiches are awesome! We went there on Monday, which is the day
   that we eat only veggies, so I couldn't try the Regis that I used to
   love. The bread, though, was enough to satisfy my cravings. Sit

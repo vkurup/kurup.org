@@ -57,7 +57,7 @@ occasionally for toys.
 [Duke \[O\]utlook](http://owa.dm.duke.edu). My new work webmail. Outlook
 2010 == HIT's idea of modern.
 
-[\[P\]icasaweb](http://picasaweb.google.com). Pictures of the cutest
+[\[P\]icasaweb](https://web.archive.org/web/20130525025223/http://picasaweb.google.com). Pictures of the cutest
 kids in the world.
 
 \[Q\]. This space for rent.

@@ -43,9 +43,9 @@ Without question, there is a bias towards Picasso in our society. It's basically
 
 Here are some great links that I found along the way. Thanks to Gladwell for such a stimulating presentation (and to the Columbia Arts Initiative for presenting it free!)
  
-- [A review of Galenson's book](http://www.eh.net/lists/archives/hes/may-2002/0044.php), [Painting Outside the Lines](http://www.amazon.com/exec/obidos/ASIN/0674006127/vinodkurupshomep)
+- [A review of Galenson's book](https://web.archive.org/web/20060322094353/http://www.eh.net/lists/archives/hes/may-2002/0044.php), [Painting Outside the Lines](http://www.amazon.com/exec/obidos/ASIN/0674006127/vinodkurupshomep)
 - [A very concise description of Galenson's finding](http://chronicle.uchicago.edu/020124/quantifyingart.shtml)
-- [The first chapter of Galenson's new book](http://www.pupress.princeton.edu/chapters/s8019.html) [Old Masters and Young Geniuses](http://www.amazon.com/exec/obidos/ASIN/0691121095/vinodkurupshomep)
+- [The first chapter of Galenson's new book](https://web.archive.org/web/20060412001756/http://www.pupress.princeton.edu/chapters/s8019.html) [Old Masters and Young Geniuses](http://www.amazon.com/exec/obidos/ASIN/0691121095/vinodkurupshomep)
 - [An original article by Galenson which summarizes his work](http://www.nber.org/reporter/fall03/galenson.html), with pretty graphs!
 
 <div id="comment-box">

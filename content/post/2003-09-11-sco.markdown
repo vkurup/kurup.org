@@ -18,7 +18,7 @@ title: SCO
 <p>
 There is a great parody of the nigerian scam spam letter crossed over
 with SCO over at <a
-href="http://www.arstechnica.com/wankerdesk/03q2/nigerian-sco.html">here</a>(ArsTechnica).
+href="https://web.archive.org/web/20030818004349/http://www.arstechnica.com/wankerdesk/03q2/nigerian-sco.html">here</a>(ArsTechnica).
 </p>
 
 <p>

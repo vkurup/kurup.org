@@ -89,7 +89,7 @@ simplification. OpenACS (like all active free-software projects) was
 changing and I couldn't keep up with it while also being a dad and a
 doctor, so I thought it would be better to outsource
 ([Wordpress](http://wordpress.org)) or simplify
-([Jekyll](http://github.com/mojombo/jekyll)/[Blogofile](http://blogofile.com)). While
+([Jekyll](http://github.com/mojombo/jekyll)/[Blogofile](https://web.archive.org/web/20110224214838/http://blogofile.com)). While
 that seems to make sense, it also means that I've spent less time on
 my website and one of the joys of my life became smaller. So, I am
 going to take a more active role in improving my website because I

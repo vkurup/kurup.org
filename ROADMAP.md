@@ -84,13 +84,15 @@ Decided:
   external links once now, and again only on request.
 
 Tasks:
-- [ ] Image download script; rewrite links.
-- [ ] External link scan → automatic Wayback rewrites + review list.
-- [ ] Yahoo Finance → dated Wayback snapshots.
-- [ ] Absolute → relative internal links.
-- [ ] Formatting leftovers from the Octopress migration (raw `{% %}`, shortcodes:
+- [x] Image download script; rewrite links. (46 images, 1.7 MB, 3 posts)
+- [x] External link scan → automatic Wayback rewrites + review list
+      (`docs/link-review.md`). 887 unique external links: 472 OK, 282 dead, ~130 unclear.
+- [x] Yahoo Finance → dated Wayback snapshots (41 of 43 quote URLs; 2 had none).
+- [x] Absolute → relative internal links, plus moved old blog URLs remapped.
+- [x] Formatting leftovers from the Octopress migration (raw `{% %}`, shortcodes:
       `imgcap` ×55, `gist`, `tweet`, `youtube`; unrendered HTML, code blocks).
-- [ ] Turn on the internal link check in the deploy workflow.
+- [x] Turn on the internal link check in the deploy workflow
+      (`bin/check-internal-links`; known-dead links without snapshots in `.link-check-ignore`).
 
 ## 4. Modernize the HTML and make pages load fast
 

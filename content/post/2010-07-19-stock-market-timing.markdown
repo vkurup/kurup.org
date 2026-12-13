@@ -25,7 +25,7 @@ supposedly tell you when to get in and out of the stock market, but my
 favorite is the [99 day rule](http://boards.fool.com/Message.asp?mid=27442724) [^1].
 
 The basic premise of the 99 day rule is that when the
-[S&P 500 Index](http://finance.yahoo.com/q?s=^GSPC) stops making new highs,
+[S&P 500 Index](https://web.archive.org/web/20100704001614/http://finance.yahoo.com/q?s=^GSPC) stops making new highs,
 investors get pessimistic and stocks fall. When it starts making new highs
 again, optimism takes over and bull markets start. The 99 day rule has 2
 parts and coincidentally uses 99 days as the cut-off for both parts. It
@@ -96,6 +96,6 @@ Here is the author's ([mungofitch](http://www.stonewellfunds.com/)) description:
 > So, overall, it's worth it. 
 
 In order to keep track of the signal, I wrote a [little python program](http://github.com/vkurup/ninety-nine) to calculate whether we are
-in buy mode or sell mode. It uses the excellent [ystockquote module](http://www.goldb.org/ystockquote.html) written by Corey Goldberg.
+in buy mode or sell mode. It uses the excellent [ystockquote module](https://web.archive.org/web/20100613041725/http://www.goldb.org/ystockquote.html) written by Corey Goldberg.
 
 [^1]: A much more [detailed description of the rule and its background](http://boards.fool.com/Message.asp?mid=27035352).

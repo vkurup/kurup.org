@@ -81,9 +81,9 @@ for the value of its parts. I bought an <a
 href="http://en.wikipedia.org/wiki/EMac">eMac</a> because it appealed to my
 sense of "bang for the buck", but I missed the portability of my
 laptop. So, I sold the eMac to Sung's parents and bought the <a
-href="http://www.everymac.com/systems/apple/powerbook_g4/stats/powerbook_g4_1.33_12.html">12-inch Powerbook</a> in the Spring of 2003. I miss the beautiful, expansive screen
+href="https://web.archive.org/web/20040620202728/http://www.everymac.com/systems/apple/powerbook_g4/stats/powerbook_g4_1.33_12.html">12-inch Powerbook</a> in the Spring of 2003. I miss the beautiful, expansive screen
 of the eMac, but I really love this new toy. The most lovable part of the
-Mac is the new operating system, <a href="http://apple.com/macosx">OS X</a>. It combines the stability and geekiness of UNIX with the beauty and
+Mac is the new operating system, <a href="https://web.archive.org/web/20030401082613/http://apple.com/macosx">OS X</a>. It combines the stability and geekiness of UNIX with the beauty and
 don't-make-me-think usability of the Mac.
 
-Apple pictures and movie obtained from <a href="http://www.apple-history.com/">Apple-History</a> website. ZX-80 picture obtained from <a href="http://utopia.knoware.nl/users/stuurmn/">Albert's Virtual Computer Museum</a>
+Apple pictures and movie obtained from <a href="http://www.apple-history.com/">Apple-History</a> website. ZX-80 picture obtained from <a href="https://web.archive.org/web/20030212091210/http://utopia.knoware.nl/users/stuurmn/">Albert's Virtual Computer Museum</a>

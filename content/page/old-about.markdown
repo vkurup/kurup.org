@@ -43,6 +43,6 @@ reacquaint myself with my love of programming. I've donated a lot time
 to the [OpenACS project](http://openacs.org) (among many others) and
 received an amazing amount of education and experience in return.
 
-I am a proud member of the [Dead Runners Society](http://storm.cadcam.iupui.edu/drs/drs.html), the
+I am a proud member of the [Dead Runners Society](https://web.archive.org/web/20110808002032/http://storm.cadcam.iupui.edu/drs/drs.html), the
 [Free Software Foundation](http://www.fsf.org) (#1088), and the
 [Electronic Frontier Foundation](http://www.eff.org).

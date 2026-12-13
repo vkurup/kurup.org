@@ -7,4 +7,4 @@ title: More Grand Canyon
 ---
 
 
-Manu sent me the pics that he took during our [Grand Canyon trip](http://kurup.org/photo/album?album_id=5317&amp;page=6). Thanks Manu!
+Manu sent me the pics that he took during our [Grand Canyon trip](https://web.archive.org/web/20061008125216/http://kurup.org/photo/album?album_id=5317&amp;page=6). Thanks Manu!

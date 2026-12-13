@@ -1,0 +1,17 @@
+# Internal links known to be dead with no Wayback Machine snapshot (roadmap #3:
+# "if there's no snapshot, leave the link as is"). bin/check-internal-links skips these.
+/images/fsf-member.png
+http://kurup.org/acs/watchdog
+http://kurup.org/content/wireless.phtml
+http://kurup.org/dave
+http://kurup.org/files/Borkware_Drip.saver.sit
+http://kurup.org/files/MVI_1618.AVI
+http://kurup.org/files/MVI_1620.AVI
+http://kurup.org/files/MVI_1621.AVI
+http://kurup.org/files/borkware-drip-vkurup-11.tar.gz
+http://kurup.org/files/gerry-kim-wedding.mov
+http://kurup.org/files/homepage.tar.gz
+http://kurup.org/kavi/photo/?folder_id=92968
+http://kurup.org/photo/album?album%5fid=80449
+imagetable/gerry2.phtml
+work.phtml

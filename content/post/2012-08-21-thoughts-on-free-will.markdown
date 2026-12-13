@@ -26,7 +26,7 @@ on that part of Einstein's character. But, it seemed so strange to me,
 since I assumed that we all have free will.
 
 So, I read Sam Harris's e-book
-[Free Will](http://www.samharris.org/free-will), in which he concisely
+[Free Will](https://web.archive.org/web/20120729062243/http://www.samharris.org/free-will), in which he concisely
 explains why free will is a myth. Take any conscious decision that you
 might make. Let's say you choose at this moment to go eat a pizza. Do
 you have the free will to make that choice? Well, you certainly can go
@@ -98,5 +98,5 @@ inputs' to my subconscious brain. Ugh, just thinking about how this
 all works makes my brain hurt. I guess this is why I never studied
 philosophy before. :-)
 
-[Free Will](http://www.samharris.org/free-will) is short and cheap and
+[Free Will](https://web.archive.org/web/20120729062243/http://www.samharris.org/free-will) is short and cheap and
 I highly recommend it.

@@ -86,4 +86,4 @@ Reboot and you should have WPA-compatible, hibernatable wireless.
 
 1. [rt2860sta driver installation](http://www.ctbarker.info/2010/05/ubuntu-1004-wireless-chipsets-and-wpa.html)
 2. [Proper hibernation](http://www.twentyways.com/2010/11/19/fixing-wireless-issues-with-asus-eeepc-1000he-running-ubuntu-10-10/)
-3. [Ubuntu Forums thread](http://ubuntuforums.org/showthread.php?t=1476007)
+3. [Ubuntu Forums thread](https://web.archive.org/web/20110811195234/http://ubuntuforums.org/showthread.php?t=1476007)

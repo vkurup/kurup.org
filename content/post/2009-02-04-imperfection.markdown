@@ -13,7 +13,7 @@ I've had a lot of great plans which I've never fulfilled. Don't get me wrong. My
 
 I planned to create a web-based running log. I actually did do this and used it for a long time, but I never did build in enough features to make it worthwhile for others to use. Or even enough to make it exciting for me to use.
 
-I planned to create a system to help me keep track of my finances. Something that would give me a snapshot of where we are now while also letting me know if we were on track for where we want to be. I am meticulous about recording all of our financial transactions (in a great program called [ledger](http://www.newartisans.com/blog/projects/ledger.html)), but I haven't taken the next step to easily and simply analyze that data.
+I planned to create a system to help me keep track of my finances. Something that would give me a snapshot of where we are now while also letting me know if we were on track for where we want to be. I am meticulous about recording all of our financial transactions (in a great program called [ledger](https://web.archive.org/web/20090208032007/http://www.newartisans.com/blog/projects/ledger.html)), but I haven't taken the next step to easily and simply analyze that data.
 
 I planned to create checklists that would make it easier to do my daily work in the hospital. There are certain things that I do everyday, or for every patient, that from time to time I forget. It's not even that I necessarily forget it. Sometimes, I just don't remember if I did it, so I have to go back and check, often finding that I **didn't** forget. Following a checklist would remove that doubt.
 
@@ -21,7 +21,7 @@ I planned to make my website really reflect me. It would have more stuff about m
 
 I planned to create a website for our family. A place where anyone in the family could create their own space to do whatever they want. A place where we could document and investigate our family tree and our family history. I actually built some of this over 10 years ago but took it down because I needed to password protect it (at the request of some family members). It's now more than 10 years later and I haven't done that simple task.
 
-I planned to create a [website for my father](http://vikurup.com/) which would talk about the great things that he has done in the world of science and now in the world of religion. Fortunately, he beat me to it, but I want to make his site even better.
+I planned to create a [website for my father](https://web.archive.org/web/20081105070718/http://vikurup.com/) which would talk about the great things that he has done in the world of science and now in the world of religion. Fortunately, he beat me to it, but I want to make his site even better.
 
 I planned to create a website for my brother-in-law, Ethan, who is starting an [immigration law practice here in Durham, NC](http://www.lawbeattie.com/). This finally got done, but there are so many things to do to make it better.
 

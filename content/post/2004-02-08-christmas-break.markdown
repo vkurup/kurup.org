@@ -6,7 +6,7 @@ title: Christmas Break
 ---
 
 
-I uploaded the [pics from my trip home over Christmas](http://kurup.org/photo/album?album_id=13244). Nope, this is not our house.  <img src="/images/christmas-lights.jpg" height="500" width="667" alt="Christmas Lights"/>
+I uploaded the [pics from my trip home over Christmas](https://web.archive.org/web/20060426014121/http://kurup.org/photo/album?album_id=13244). Nope, this is not our house.  <img src="/images/christmas-lights.jpg" height="500" width="667" alt="Christmas Lights"/>
 
 <div id="comment-box">
 <h2>Comments from old site</h2>
