@@ -1,5 +1,5 @@
 baseURL = "https://kurup.com/"
-languageCode = "en-us"
+locale = "en-US"
 title = "Vinod Kurup"
 theme = "kurup"
 pygmentscodefences = true
