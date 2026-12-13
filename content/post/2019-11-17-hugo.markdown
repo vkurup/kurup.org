@@ -5,7 +5,7 @@ categories:
 - blog
 ---
 
-I moved my blog from Octopress to [Hugo](https://gohugo.io/) today. I had been [slightly unhappy with Octopress for a while now](https://kurup.org/blog/2014/07/22/pygments-on-arch-linux/), but
+I moved my blog from Octopress to [Hugo](https://gohugo.io/) today. I had been [slightly unhappy with Octopress for a while now](/blog/2014/07/22/pygments-on-arch-linux/), but
 mainly I just wanted something new to play with. Hugo is MUCH faster than Octopress was:
 
 ```bash

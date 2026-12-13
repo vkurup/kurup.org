@@ -147,7 +147,7 @@ anything special to get tDOM working with OpenACS 5.
 - 2004-01-05 - Added fixes from [Jeff Davis][8].
 - 2003-09-14 - Initial Revision
 
-[1]: http://kurup.org "Vinod Kurup's site"
+[1]: / "Vinod Kurup's site"
 [2]: http://borkware.com/rants/openacs/ "MarkD's guide"
 [3]: http://openacs.org/forums/message-view?message_id=136910 "Andrei's instructions"
 [4]: http://sourceforge.net/cvs/?group_id=3152 "Aolserver"

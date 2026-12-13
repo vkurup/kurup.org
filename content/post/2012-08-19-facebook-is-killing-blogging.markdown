@@ -9,7 +9,7 @@ title: Facebook is killing blogging
 
 Looks like August 18th was
 International-Prominent-Bloggers-Complain-About-Facebook-Killing-Blogging
-Day. I was just [two weeks too early](http://www.kurup.org/blog/2012/08/03/blogging-again/).
+Day. I was just [two weeks too early](/blog/2012/08/03/blogging-again/).
 
 - Tim Bray: [Blogodammerung](http://www.tbray.org/ongoing/When/201x/2012/08/18/Blogodammerung)
 - Scott Hanselman: [Your words are wasted](http://www.hanselman.com/blog/YourWordsAreWasted.aspx)

@@ -20,7 +20,7 @@ This works and it's really easy to code, but it doesn't give much information ab
 
 A lot of other blog packages use permalinks which look like this:
 
-    http://kurup.org/blog/2006/03/01/tag-cloud
+    /blog/2006/03/01/tag-cloud
 
 It's easy to tell how old the post is, and what it might be about. More importantly, it seems that search engines give URLs like this more weight. So, I've gone ahead and made the changes on my blog. Enjoy!
 
