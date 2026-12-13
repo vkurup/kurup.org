@@ -3,6 +3,7 @@ date: 2026-12-12T14:12:00
 title: Mandatory AI Post
 categories:
 - blog
+mastodon: https://mastodon.social/@vkurup/117776572068297526
 ---
 
 OK, I got a notice from the Blogging Police that my license to blog was going to be
