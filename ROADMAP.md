@@ -19,18 +19,26 @@ Decided:
 - Push to `master` deploys. No pull-request build check.
 
 Tasks:
-- [ ] Verify `kurup.com` as a domain in GitHub account settings first, so nobody
+- [x] Verify `kurup.com` as a domain in GitHub account settings first, so nobody
       else can claim it while it's moving.
-- [ ] Add the workflow (Hugo 0.123.7 pinned, with the theme submodule).
-- [ ] **Domain move (a session with Vinod around to check it):** remove the
+- [x] Add the workflow (Hugo 0.123.7 pinned, with the theme submodule).
+- [x] **Domain move (a session with Vinod around to check it):** remove the
       custom domain from `vkurup.github.io`, add it to `kurup.org`, wait for the
       certificate, turn on HTTPS enforcement. Check kurup.com, www.kurup.com,
       kurup.org and a few old post URLs.
-- [ ] Archive `vkurup.github.io`. Remove the `public/` submodule and `deploy.sh`.
+- [x] Remove `deploy.sh`.
+- [ ] Archive `vkurup.github.io` (unpublish its Pages first); delete the local
+      `public/` folder and `.git/modules/public`.
 - [ ] Delete `Dockerfile` (Hugo 0.59, unused), `dist/main.js` (untracked, unused),
       the `[blackfriday]` config block and the old archetype.
-- [ ] `.gitignore`: `.hugo_build.lock`, `public/`, `resources/_gen/`.
-- [ ] Rewrite the README: writing → preview (`hugo server`) → `git push`.
+- [x] `.gitignore`: `.hugo_build.lock`, `public/`, `resources/_gen/`.
+- [x] Rewrite the README: writing → preview (`hugo server`) → `git push`.
+
+Done 2026-12-13: domain moved to the `kurup.org` repo at 03:12 UTC, with about 2 s
+between removing and re-adding it. The certificate was approved immediately (the domain was
+verified), HTTPS is enforced, and 40 random sitemap URLs returned 200. The `kurup.org` redirect
+is now a 301 instead of a 302. The fresh build had dropped one URL; an alias on "Cory
+Doctorow Rabbit Hole" keeps it.
 
 Done: disabled the broken 2021 pre-commit hook in the `public/` submodule
 (`.git/modules/public/hooks/pre-commit.disabled`), 2026-12-12.

@@ -1,42 +1,34 @@
-What is this?
--------------
+# kurup.com
 
-This is the source code for my website at [https://www.kurup.org/](https://www.kurup.org). It is a
-Hugo generated site, using the [Hugo-Octopress](https://themes.gohugo.io/hugo-octopress/) theme. (It
-used to be an Octopress site).
+Source for my website at [https://kurup.com/](https://kurup.com/), built with
+[Hugo](https://gohugo.io/) and the [Hugo-Octopress](https://themes.gohugo.io/hugo-octopress/)
+theme (it used to be an Octopress site). Plans are in [ROADMAP.md](ROADMAP.md).
 
-Local Setup
-===========
+## Writing a post
 
-#. [Install hugo](https://gohugo.io/getting-started/installing/)
+1. In Emacs, create `content/post/YYYY-MM-DD-slug.markdown` with front matter like:
 
+   ```yaml
+   ---
+   date: 2026-12-12T14:12:00
+   title: Mandatory AI Post
+   categories:
+   - blog
+   ---
+   ```
 
-Github pages setup
-==================
+2. Preview at http://localhost:1313: `hugo server`
+3. Publish: commit and `git push`. Pushing to `master` builds and deploys the site
+   (`.github/workflows/pages.yml`, Hugo version pinned there). Anything pushed goes live,
+   so don't commit unfinished posts.
+4. Optional: toot about it, then `M-x vk/blog-set-mastodon` with the toot URL and push
+   again. The post footer then links to the Mastodon discussion.
 
-Followed this: https://gohugo.io/hosting-and-deployment/hosting-on-github/
+## Hosting
 
-Site changes
-============
-
-#. Make the changes in the `content` directory. Build the site and view it at localhost:1313:
-
-     hugo server -D
-
-#. Fully build the site:
-
-     hugo
-
-#. When you're satisfied, push to github pages:
-
-     ./deploy.sh
-
-#. Commit and push the source changes
-
-Domains
-=======
-
-Github pages points kurup.com using the CNAME file in the static directory, and a CNAME
-record at cloudflare for www.kurup.com
-
-Cloudflare points kurup.org here via https://community.cloudflare.com/t/redirecting-one-domain-to-another/81960
+- GitHub Pages serves this repo at `kurup.com` (custom domain set in the repo's Pages
+  settings and `static/CNAME`; the domain is verified on the vkurup account).
+- DNS for kurup.com is on Cloudflare, pointing straight at GitHub (not proxied);
+  `www.kurup.com` is a CNAME to `vkurup.github.io`.
+- `kurup.org` and `www.kurup.org` are proxied by Cloudflare, and a redirect rule sends
+  them to the same path on kurup.com (301).
