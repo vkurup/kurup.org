@@ -1,0 +1,4 @@
+{{/* {{< gist USER ID >}}: embeds a GitHub gist (Hugo removed its built-in gist shortcode in v0.156). */}}
+{{ $user := .Get 0 }}{{ $id := .Get 1 }}
+<script src="https://gist.github.com/{{ $user }}/{{ $id }}.js"></script>
+<noscript><a href="https://gist.github.com/{{ $user }}/{{ $id }}">View the code on GitHub (gist {{ $id }})</a></noscript>

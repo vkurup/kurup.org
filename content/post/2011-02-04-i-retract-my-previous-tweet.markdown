@@ -16,7 +16,7 @@ Last week, my 1996 Altima died. The starter seemed to be firing, but the engine 
 We tried jumping it, but that didn't work. I called a tow truck and then tweeted about how upset I
 was with the universe.
 
-{{< tweet user="vkurup" id="31553126746038272" >}}
+<blockquote class="tweet"><p>hey universe, I would love to go a full 6 months without a car dying. #kthxbye</p>&mdash; Vinod Kurup (@vkurup) <a href="https://twitter.com/vkurup/status/31553126746038272">January 30, 2011</a></blockquote>
 
 Snarky, huh? Even stuck the childish #kthxbye in there. Blaming the
 universe is kinda like getting upset with God, in a scientist's mind.
