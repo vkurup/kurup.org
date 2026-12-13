@@ -188,3 +188,6 @@ a.label:focus {
 #comment-box .signature { font-style: normal; font-size: 0.85em; color: #777; margin: 0.4em 0; }
 #comment-box .signature .author { font-weight: bold; color: #444; margin-right: 0.5em; }
 #comment-box .signature .reply-to { margin-right: 0.5em; }
+
+/* Readable post dates/meta (was #aaa on #f8f8f8, 2.2:1 contrast) */
+article header p, article header p.meta, article > footer p.meta { color: #6b6b6b; }
