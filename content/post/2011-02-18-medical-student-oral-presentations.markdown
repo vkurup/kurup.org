@@ -9,7 +9,7 @@ title: Medical Student Oral Presentations
 
 I enjoyed
 [@FutureDocs](http://twitter.com/FutureDocs/status/38428516961751040)'
-[guide to medical student oral presentations](http://futuredocsblog.com/2010/10/20/preparing-for-attending-rounds-some-things-don%E2%80%99t-change/),
+[guide to medical student oral presentations](https://web.archive.org/web/20101114174947/http://futuredocsblog.com/2010/10/20/preparing-for-attending-rounds-some-things-don%E2%80%99t-change/),
 so I thought I'd share the cheat sheet that I give to the medical
 students and PA students when I start each teaching block. As she
 mentioned, presentations always have to be tailored to the listener,
@@ -22,7 +22,7 @@ for each presentation like you are preparing to give a talk to a
 roomful of people. For me, that meant practicing the presentation at
 home and with the residents before I presented to an attending.
 
-I also give each student a printed copy of the [guidelines posted at the University of Washington's medical education site](https://depts.washington.edu/medclerk/drupal/pages/Oral-Presentation-Guidelines). It
+I also give each student a printed copy of the [guidelines posted at the University of Washington's medical education site](https://web.archive.org/web/20110425003255/https://depts.washington.edu/medclerk/drupal/pages/Oral-Presentation-Guidelines). It
 goes into more detail about all of these issues. My favorite portion
 is the graph that they present, which I'll reproduce here:
 

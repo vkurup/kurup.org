@@ -6,7 +6,7 @@ title: Cobra (COBR) announces great results
 ---
 
 
-Cobra Industries ([COBR](http://finance.yahoo.com/q?s=COBR)) announced their second quarter results today. I bought COBR in February 2005 because they seemed really undervalued (based on Price/Book and Price/Earnings ratios). They make [CB radios](http://en.wikipedia.org/wiki/Citizens_Band), [2-way radios](http://en.wikipedia.org/wiki/Two_way_radio), radar detectors, and are starting to make handheld GPS devices. Cobra owns around 60% of the CB radio market, 20% of the 2-way radio market and 60% of the radar-detector market. They've just started in the GPS market and their major product, the NavOne 3000, seems like a flop so far.
+Cobra Industries ([COBR](https://web.archive.org/web/20050528073302/http://finance.yahoo.com/q?s=COBR)) announced their second quarter results today. I bought COBR in February 2005 because they seemed really undervalued (based on Price/Book and Price/Earnings ratios). They make [CB radios](http://en.wikipedia.org/wiki/Citizens_Band), [2-way radios](http://en.wikipedia.org/wiki/Two_way_radio), radar detectors, and are starting to make handheld GPS devices. Cobra owns around 60% of the CB radio market, 20% of the 2-way radio market and 60% of the radar-detector market. They've just started in the GPS market and their major product, the NavOne 3000, seems like a flop so far.
 
 This quarter, their revenue and earning were way up and the stock price jumped 25% today (Woo hoo!). I listened to the conference call and here are my thoughts.
 

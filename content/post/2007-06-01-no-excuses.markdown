@@ -9,6 +9,6 @@ title: No excuses
 
 _Attention Wisconsin Family Members:_
 
-[Midwest Airlines is restarting direct flights from Milwaukee to Raleigh-Durham.](http://www.newsobserver.com/news/story/587741.html) 
+[Midwest Airlines is restarting direct flights from Milwaukee to Raleigh-Durham.](https://web.archive.org/web/20081013181412/http://www.newsobserver.com/news/story/587741.html) 
 
 Just FYI :-)

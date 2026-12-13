@@ -7,7 +7,7 @@ title: 4th Annual Cousins Reunion
 ---
 
 
-We went whitewater rafting in Pennsylvania in 2000, sea-kayaking in North Carolina in 2001, and [death-marching (er... hiking) in the Grand Canyon in 2002](http://kurup.org/photo/album?album_id=5317). This year, we chose [kayaking and hiking in Seattle](http://kurup.org/photo/album?album_id=5564).
+We went whitewater rafting in Pennsylvania in 2000, sea-kayaking in North Carolina in 2001, and [death-marching (er... hiking) in the Grand Canyon in 2002](https://web.archive.org/web/20060226123903/http://kurup.org/photo/album?album_id=5317). This year, we chose [kayaking and hiking in Seattle](https://web.archive.org/web/20061008084316/http://kurup.org/photo/album?album_id=5564).
 
 We went kayaking near the [San Juan Islands](http://www.guidetosanjuans.com/) on Thursday. It was a great upper body workout and our guide [Martine](http://sea-quest-kayak.com/sea-kayaking-guides.htm) was a fountain of information. We saw some harbor seals close up and a bald eagle from afar. We (well some of us) were really hoping to see whales, but unfortunately, they didn't cooperate.
 
@@ -19,4 +19,4 @@ After basketball, we ate brunch at the Space Needle and took in the great views 
 
 I'm skipping over a lot of details, but the bottom line is that I had an amazing time. It's always more fun than I imagine it could ever be. I can't wait til next year.
 
-See [Manu's site](http://kurup.net/seattle.htm) for some more pictures.
+See [Manu's site](https://web.archive.org/web/20030813092755/http://kurup.net/seattle.htm) for some more pictures.

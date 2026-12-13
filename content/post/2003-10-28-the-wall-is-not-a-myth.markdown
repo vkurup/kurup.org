@@ -9,7 +9,7 @@ title: The Wall is not a myth
 
 
 I ran the [Marine Corps Marathon](http://marinemarathon.com) yesterday
-and can now confirm that [Hitting the Wall](http://www.badwaterultra.com/training/bane.html) is a real
+and can now confirm that [Hitting the Wall](https://web.archive.org/web/20031002055026/http://www.badwaterultra.com/training/bane.html) is a real
 phenomenon. I finished about 5 minutes faster than I did in Chicago
 (2000), but I was really hoping to break 4:30. Everything was going
 great through the halfway point (2:11:48 - 10:04 mpm) when a few

@@ -6,7 +6,7 @@ title: I need a Clocky
 ---
 
 
-[Clocky](http://bicillin.media.mit.edu/clocky/), an alarm clock that runs and hides, so you can't hit snooze.
+[Clocky](https://web.archive.org/web/20050331031752/http://bicillin.media.mit.edu/clocky/), an alarm clock that runs and hides, so you can't hit snooze.
 
 <div id="comment-box">
 <h2>Comments from old site</h2>

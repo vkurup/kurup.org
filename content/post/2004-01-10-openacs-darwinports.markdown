@@ -23,7 +23,7 @@ create one and add its location to `/opt/local/etc/ports/sources.conf` (I
 use `file:///Users/vinod/dports-dev`). Here's the steps I took to get
 everything to work (on Mac OS X Panther).
 
-    :~$ wget http://www.kurup.org/files/openacs-dports.tgz
+    :~$ wget https://web.archive.org/web/20060314193304/http://www.kurup.org/files/openacs-dports.tgz
     :~$ tar xvzf openacs-dports.tgz
     dports-dev/www/
     dports-dev/www/aolserver-nscache/
@@ -227,4 +227,4 @@ be happy to hear any comments or questions.
 
 [1]: http://en.wikipedia.org/wiki/DarwinPorts "Darwinports on Wikipedia"
 [2]: http://openacs.org/doc/openacs-5-1/complete-install.html "OpenACS Documentation"
-[3]: /files/openacs-dports.tgz "OpenACS dport"
+[3]: https://web.archive.org/web/20060314193304/http://www.kurup.org/files/openacs-dports.tgz "OpenACS dport"

@@ -9,5 +9,5 @@ title: PhotoDB fixed
 ---
 
 
-I [fixed some security issues](http://kurup.org/acs/photodb.html) in
+I [fixed some security issues](https://web.archive.org/web/20061008120303/http://kurup.org/acs/photodb.html) in
 the OpenACS photodb module.

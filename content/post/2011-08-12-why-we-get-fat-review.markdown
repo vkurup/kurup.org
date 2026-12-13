@@ -130,4 +130,4 @@ Some other much more entertaining and useful links:
 - [Latest in Paleo podcast](http://www.latestinpaleo.com/)
 - [Weston A. Price Foundation](http://www.westonaprice.org/)
 - [Paleo Diet: Link Primer](http://hivelogic.com/articles/the-paleo-diet-a-link-primer/)
-- [Great podcast episode by 2 Duke docs](http://radio.theheart.org/bob-harrington-show/2010/12/10/31-atkins-diet-obesity-and-cardiovascular-disease-risk-with-dr-eric-westman) - theheart.org
+- [Great podcast episode by 2 Duke docs](https://web.archive.org/web/20111014235108/http://radio.theheart.org/bob-harrington-show/2010/12/10/31-atkins-diet-obesity-and-cardiovascular-disease-risk-with-dr-eric-westman) - theheart.org

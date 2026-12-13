@@ -9,7 +9,7 @@ title: Big Island Hawai'i
 ---
 
 
-We're back from a week in paradise and have the [photos to prove it](http://kurup.org/photo/album?album_id=61014). Thanks to Peary and Michelle for the warm hospitality in Honolulu. We thoroughly enjoyed every moment. The weather was perfect which was especially nice since it had rained for the 40 days prior to our arrival. Kalua pig is even better than it sounds.
+We're back from a week in paradise and have the [photos to prove it](https://web.archive.org/web/20060420075935/http://kurup.org/photo/album?album_id=61014). Thanks to Peary and Michelle for the warm hospitality in Honolulu. We thoroughly enjoyed every moment. The weather was perfect which was especially nice since it had rained for the 40 days prior to our arrival. Kalua pig is even better than it sounds.
 
 {{< imgcap title="Mala at Akaka Falls" src="/images/waterfall-sm.jpg" >}}
 

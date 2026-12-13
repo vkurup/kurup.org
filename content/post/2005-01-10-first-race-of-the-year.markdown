@@ -7,7 +7,7 @@ title: First Race of the Year
 ---
 
 
-**[Fred Lebow Classic](http://web2.nyrrc.org/cgi-bin/start.cgi/aes-programs/results/startup.html?result.id=a50109&amp;result.year=2005)**
+**[Fred Lebow Classic](https://web.archive.org/web/20050306032113/http://web2.nyrrc.org/cgi-bin/start.cgi/aes-programs/results/startup.html?result.id=a50109&amp;result.year=2005)**
 
 I've run about 10 miles in the past 2 months, so I wasn't expecting anything great on Sunday. My conservative goal was 50 minutes. I didn't set any other goals.
 

@@ -10,7 +10,7 @@ title: Google Listen doesn't rock
 In the years I've been listening to podcasts, I've only found 2
 podcast clients that I've really liked: iTunes (back around 2005-2007)
 and a bash script that I wrote which simply copied files downloaded by
-[podget](http://podget.sourceforge.net/) onto my iPod nano. [Google Listen](http://listen.googlelabs.com/) on my Droid X (Android 2.2) is
+[podget](http://podget.sourceforge.net/) onto my iPod nano. [Google Listen](https://web.archive.org/web/20110429202022/http://listen.googlelabs.com/) on my Droid X (Android 2.2) is
 tolerable, but only barely. I think my requirements are simple. I want
 to put in URLs and have the client get all the podcasts in that URL
 and stick them in a queue. I want the client to refresh every N hours

@@ -10,7 +10,7 @@ title: Ecce Bed &amp; Breakfast
 
 <img src="/images/ecce-panorama.jpg" width="580" alt="Ecce view" />
 
-Can you believe that it's been a year since [we got married](http://kurup.org/wedding)? Me neither. For our wedding, Mike
+Can you believe that it's been a year since [we got married](https://web.archive.org/web/20080917041740/http://kurup.org/wedding)? Me neither. For our wedding, Mike
 and Ellie gave us a generous gift certificate to the bed &amp;
 breakfast of our choice. It took a while to find the right one. We
 started at bedandbreakfast.com and surfed dozens of listings. This
@@ -19,7 +19,7 @@ websites don't provide nearly enough information. I want more photos,
 more reviews. I want to get a feel for the atmosphere.
 
 We finally found a website that showed off those things and made a
-reservation at [Ecce](http://www.eccebedandbreakfast.com/). We had
+reservation at [Ecce](https://web.archive.org/web/20060904104843/http://www.eccebedandbreakfast.com/). We had
 high expectations, but I'm happy to say that they were exceeded. You
 won't find more hospitable proprietors than Alan and Kurt. Our [room was tastefully designed](/images/ecce-room.jpg) and was stocked
 with a gourmet coffee machine, TV/DVD/VCR, fridge and jacuzzi! It was

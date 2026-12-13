@@ -7,11 +7,11 @@ title: Wall of water
 ---
 
 
-http://www.cnn.com/2004/US/West/08/05/wallofwater.ap/index.html (link now broken)
+https://web.archive.org/web/20040918130216/http://www.cnn.com/2004/US/West/08/05/wallofwater.ap/index.html (link now broken)
 
 > The sudden release of water from Ralston Reservoir south of Auburn sent a "wall of water three to four-feet high" down the Middle Fork of the American River, said California Highway Patrol spokesman Tom Marshall. 
 
-That's the river that we rafted down a couple weeks ago during our [5th Annual Cousins Trip](http://kurup.org/photo/album?album_id=14824). If it had happened during our trip, I still probably would've been the first one to fall in.
+That's the river that we rafted down a couple weeks ago during our [5th Annual Cousins Trip](https://web.archive.org/web/20060425120327/http://kurup.org/photo/album?album_id=14824). If it had happened during our trip, I still probably would've been the first one to fall in.
 
 <div id="comment-box">
 <h2>Comments from old site</h2>
@@ -19,7 +19,7 @@ That's the river that we rafted down a couple weeks ago during our [5th Annual C
 <div class="one-comment">
 <p><b>Oregon's walls of water</b></p>
 <p>
-Oregon has its share of huge walls of water. One was <a href="http://www.wrh.noaa.gov/Portland/history.html">40 feet high</a>, in 1903, and there is a prehistorical record of a <a href="http://www.fs.fed.us/r6/columbia/missoula.htm">2000 foot wall of water</a> that carved out much of the geological formations now present in the Northwest!
+Oregon has its share of huge walls of water. One was <a href="http://www.wrh.noaa.gov/Portland/history.html">40 feet high</a>, in 1903, and there is a prehistorical record of a <a href="https://web.archive.org/web/20050212204159/http://www.fs.fed.us/r6/columbia/missoula.htm">2000 foot wall of water</a> that carved out much of the geological formations now present in the Northwest!
 </p>
 <p>
 Not trying to outdo you, just thought that was a pretty interesting

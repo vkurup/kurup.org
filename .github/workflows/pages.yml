@@ -31,6 +31,8 @@ jobs:
           hugo version
       - name: Build
         run: hugo --destination public
+      - name: Check internal links
+        run: bin/check-internal-links public
       - uses: actions/upload-pages-artifact@v3
         with:
           path: public

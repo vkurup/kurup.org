@@ -27,7 +27,7 @@ Total in 808 ms
 
 It is nice to generate my entire site in less than a second. 
 
-But I still liked the style and theme of my old site, so I was happy to find that [someone had already built an Octopress theme for Hugo](https://themes.gohugo.io/hugo-octopress/). I promptly
+But I still liked the style and theme of my old site, so I was happy to find that [someone had already built an Octopress theme for Hugo](https://web.archive.org/web/20191119124842/https://themes.gohugo.io/hugo-octopress/). I promptly
 stole his work and customized a few things here and there to make it look (nearly) exactly like my
 old site did. Yay! Thanks to [Parsia](https://parsiya.net/) for building that theme. I've also
 subscribed to his RSS feed because his site looks pretty interesting.

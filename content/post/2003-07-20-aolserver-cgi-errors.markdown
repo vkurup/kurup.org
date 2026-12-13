@@ -32,4 +32,4 @@ to
     ns_param   map "POST /cgi-bin/mt /home/${user_account}/cgi-bin/mt" 
     ns_param   Interps CGIinterps
 
-Problem solved. Further reading: [http://jongriffin.com/static/consultant/nscgi](http://jongriffin.com/static/consultant/nscgi) -  sure wish I had read that before I started messing with ns_cgi.
+Problem solved. Further reading: [http://jongriffin.com/static/consultant/nscgi](https://web.archive.org/web/20030204094958/http://jongriffin.com/static/consultant/nscgi) -  sure wish I had read that before I started messing with ns_cgi.

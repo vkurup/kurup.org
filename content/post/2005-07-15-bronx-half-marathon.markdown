@@ -10,7 +10,7 @@ title: Bronx Half-Marathon
 
 <img class="inset right" src="/images/bronx-half.jpg" height="500" width="333" alt="Finishing the Bronx Half Marathon" />
 
-I ran the [Bronx Half-Marathon](http://web2.nyrrc.org/cgi-bin/start.cgi/aes-programs/results/startup.html?result.id=a50710&amp;result.year=2005) on Sunday in 2:07:05. I ran the same race last year in 2:07:02. How's that for consistent?. Of course, I'd rather be consistently _fast_ than consistently _slow_, but I'm trying to look on the bright side. By the way, I really do enjoy these races more than my pictures would suggest :-)
+I ran the [Bronx Half-Marathon](https://web.archive.org/web/20051029184744/http://web2.nyrrc.org/cgi-bin/start.cgi/aes-programs/results/startup.html?result.id=a50710&amp;result.year=2005) on Sunday in 2:07:05. I ran the same race last year in 2:07:02. How's that for consistent?. Of course, I'd rather be consistently _fast_ than consistently _slow_, but I'm trying to look on the bright side. By the way, I really do enjoy these races more than my pictures would suggest :-)
 
 We started near Lehman College and ran along beautiful tree-lined streets like Sedgwick Avenue and Mosholu Parkway. The course does a few U-turns, so you get to see the leaders coming back. That's always motivating for me. The only annoying stretch is the out and back down the middle of the sun-exposed Grand Concourse. On a bright sunny day, that really drains you.
 
