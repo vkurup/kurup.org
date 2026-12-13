@@ -1,2 +1,4 @@
 /public/
 dist
+.hugo_build.lock
+/resources/_gen/

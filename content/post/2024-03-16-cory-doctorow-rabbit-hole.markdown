@@ -1,6 +1,8 @@
 ---
 date: 2024-03-16T20:59:00
 title: Cory Doctorow Rabbit Hole
+aliases:
+- /blog/2024/03/15/cory-doctorow-rabbit-hole/
 categories:
 - writing
 ---
