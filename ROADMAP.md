@@ -54,7 +54,7 @@ Decided:
 - Other ways to write (phone, drafts in `life/`) are for later.
 
 Tasks:
-- [ ] `C-c b` → `vk/blog-new-post`: ask for the title, choose categories (read from
+- [x] `C-c b` → `vk/blog-new-post`: ask for the title, choose categories (read from
       existing posts' front matter each time), write
       `content/post/YYYY-MM-DD-slug.markdown` with `date`/`title`/`categories`, open it.
 - [ ] `vk/blog-copy-review`: copy the current book review to the clipboard as plain
