@@ -1,14 +1,14 @@
 {{/* Comments left via Disqus 2009–2025, archived as static HTML (data/disqus_archive.json). */}}
 {{ with index .Site.Data.disqus_archive .RelPermalink }}
-<div id="comment-box">
+<div id="comment-box" class="archived-comments">
 <h2>Comments (archived from Disqus)</h2>
 {{ range . }}
 <div class="one-comment">
-{{ .html | safeHTML }}
 <address class="signature">
 <span class="author">{{ .author }}</span>{{ with .reply_to }} <span class="reply-to">replying to {{ . }}</span>{{ end }}
 <span class="date">{{ .date }}</span>
 </address>
+{{ .html | safeHTML }}
 </div>
 {{ end }}
 </div>
