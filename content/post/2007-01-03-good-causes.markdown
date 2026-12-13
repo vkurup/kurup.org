@@ -6,7 +6,7 @@ title: Good causes
 ---
 
 
-I [posted about this last year](http://kurup.org/blog/2005/12/30/good-causes), so here's our updated donation list for 2006. Again, I think they're all great causes, so I encourage you to check them out.
+I [posted about this last year](/blog/2005/12/31/good-causes/), so here's our updated donation list for 2006. Again, I think they're all great causes, so I encourage you to check them out.
 
 - [Electronic Frontier Foundation](http://www.eff.org/about/) - The internet is the most innovative force in our lives and the EFF working to preserve freedom on the net.
 - [Free Software Foundation](http://www.fsf.org/) - When [software is free](http://www.gnu.org/philosophy/free-sw.html), it means that we don't have to reinvent the wheel over and over again. That allows developers to focus on more and more interesting problems.

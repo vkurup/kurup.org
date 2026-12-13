@@ -42,7 +42,7 @@ for later reading. I use the [Instafetch](http://market.android.com/search?q=ins
 [\[J\]ournal Watch](http://jwatch.org). Phew! At least one site relevant
 to my day job!
 
-[\[K\]urup.org](http://kurup.org). The most amazing site on the internet.
+[\[K\]urup.org](/). The most amazing site on the internet.
 
 [\[L\]loogg](http://lloogg.com). `tail -f access.log` for the web
 
