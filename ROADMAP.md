@@ -27,9 +27,10 @@ Tasks:
       certificate, turn on HTTPS enforcement. Check kurup.com, www.kurup.com,
       kurup.org and a few old post URLs.
 - [x] Remove `deploy.sh`.
-- [ ] Archive `vkurup.github.io` (unpublish its Pages first); delete the local
-      `public/` folder and `.git/modules/public`.
-- [ ] Delete `Dockerfile` (Hugo 0.59, unused), `dist/main.js` (untracked, unused),
+- [x] Archive `vkurup.github.io`. Its Pages can't be turned off (it's the user site),
+      so it now contains only `index.html`/`404.html` that redirect to the same path on
+      kurup.com. Local `public/` and `.git/modules/public` deleted.
+- [x] Delete `Dockerfile` (Hugo 0.59, unused), `dist/main.js` (untracked, unused),
       the `[blackfriday]` config block and the old archetype.
 - [x] `.gitignore`: `.hugo_build.lock`, `public/`, `resources/_gen/`.
 - [x] Rewrite the README: writing → preview (`hugo server`) → `git push`.
