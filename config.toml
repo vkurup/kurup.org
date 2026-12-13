@@ -4,7 +4,6 @@ title = "Vinod Kurup"
 theme = "kurup"
 pygmentscodefences = true
 pygmentsStyle = "solarized-dark"
-disqusShortname = "vkurup"
 
 [author]
   name = "Vinod Kurup, MD"
@@ -15,9 +14,9 @@ disqusShortname = "vkurup"
 
 [params]
   author = "Vinod Kurup, MD"
+  email = "vinod@kurup.com"  # "Reply by email" link under each post
   truncate = false
   description = "Inside Vinod Kurup's brain"
-  googleAnalytics = "UA-79447-1"
   searchEngineURL = "https://www.google.com/search"
   subtitle = "Hospitalist/programmer in search of the meaning of life"
   rss = true
