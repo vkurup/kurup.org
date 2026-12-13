@@ -23,14 +23,6 @@
 {{ end }}
 <!-- End Piwik Code -->
 
-{{ with .Site.Params.googleAnalytics }}
-<script>
- var _gaq=[['_setAccount','{{ . }}'],['_trackPageview']];
- (function(d,t){var g=d.createElement(t),s=d.getElementsByTagName(t)[0];
-   g.src=('https:'==location.protocol?'//ssl':'//www')+'.google-analytics.com/ga.js';
-   s.parentNode.insertBefore(g,s)}(document,'script'));
-</script>
-{{ end }}
 
 <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "2f7b54393e3c4799ab8f37fcaf97e029"}'></script><!-- End Cloudflare Web Analytics -->
   </body>
