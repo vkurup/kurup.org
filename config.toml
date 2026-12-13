@@ -56,9 +56,6 @@ disqusShortname = "vkurup"
   Name = "Running"
   URL = "/running/"
 
-[blackfriday]
-  fractions = false
-
 [markup]
   [markup.goldmark]
     [markup.goldmark.renderer]
