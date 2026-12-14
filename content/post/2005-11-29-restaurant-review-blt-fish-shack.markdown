@@ -1,6 +1,5 @@
 ---
 categories:
-- restaurant-review
 - food
 - new-york-city
 date: '2005-11-29T00:00:00'

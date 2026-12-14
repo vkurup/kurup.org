@@ -1,6 +1,6 @@
 ---
 categories:
-- brooklyn
+- new-york-city
 - race
 - running
 date: '2006-03-18T00:00:00'

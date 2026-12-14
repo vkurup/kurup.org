@@ -1,8 +1,7 @@
 ---
 categories:
 - family
-- hawaii
-- vacation
+- travel
 date: '2006-04-10T00:00:00'
 permalink: /blog/2006/04/10/big-island-hawaii
 title: Big Island Hawai'i

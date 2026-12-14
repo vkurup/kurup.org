@@ -3,7 +3,6 @@ categories:
 - linux
 - sysadmin
 - pound
-- debian
 - troubleshooting
 date: '2006-02-17T00:00:00'
 title: Pound update kills my website

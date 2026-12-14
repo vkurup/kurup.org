@@ -1,10 +1,7 @@
 ---
 categories:
 - new-york-city
-- bronx
 - food
-- pizza
-- restaurant-review
 date: '2006-05-04T00:00:00'
 title: Louie and Ernie's
 ---

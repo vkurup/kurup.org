@@ -2,7 +2,6 @@
 categories:
 - investing
 - google
-- finance
 date: '2006-03-21T00:00:00'
 title: finance.google.com
 ---

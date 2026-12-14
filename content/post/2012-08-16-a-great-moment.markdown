@@ -1,6 +1,6 @@
 ---
 categories:
-- fatherhood
+- parenting
 - happiness
 comments: true
 date: '2012-08-16T10:24:34'

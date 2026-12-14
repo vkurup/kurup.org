@@ -1,6 +1,5 @@
 ---
 categories:
-- bronx
 - new-york-city
 - bad
 - mta

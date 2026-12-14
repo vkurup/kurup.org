@@ -3,7 +3,6 @@ date: 2020-12-09T16:41:00
 title: Deleting old snaps
 categories:
 - cheatsheet
-- ubuntu
 - linux
 ---
 

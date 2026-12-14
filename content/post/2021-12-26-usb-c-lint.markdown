@@ -2,7 +2,7 @@
 date: 2021-12-26T08:36:00
 title: USB-C lint
 categories:
-- tech support
+- computers
 ---
 
 ## The problem

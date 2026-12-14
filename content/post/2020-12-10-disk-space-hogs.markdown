@@ -3,7 +3,6 @@ date: 2020-12-10T16:48:35
 title: Disk Space Hogs
 categories:
 - cheatsheet
-- ubuntu
 - linux
 ---
 

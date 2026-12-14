@@ -1,7 +1,6 @@
 ---
 categories:
 - linux
-- unix
 - sysadmin
 date: '2010-07-16T21:01:00'
 title: inotify

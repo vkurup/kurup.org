@@ -2,7 +2,7 @@
 categories:
 - linux
 - video
-- mac
+- mac-os-x
 comments: true
 date: '2011-08-10T15:30:08'
 title: Openshot Video Editor

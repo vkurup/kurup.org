@@ -1,7 +1,6 @@
 ---
 categories:
 - free-software
-- open-source
 - medicine
 - writing
 date: '2002-11-24T00:00:00'

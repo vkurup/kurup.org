@@ -1,10 +1,9 @@
 ---
 categories:
-- sonoma
+- travel
 - life
 - family
 - honeymoon
-- napa
 - wedding
 date: '2005-11-27T00:00:00'
 title: 'Life Update: The Honeymoon'

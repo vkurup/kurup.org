@@ -1,6 +1,6 @@
 ---
 categories:
-- new-york
+- new-york-city
 - review
 - travel
 date: '2006-09-05T00:00:00'
