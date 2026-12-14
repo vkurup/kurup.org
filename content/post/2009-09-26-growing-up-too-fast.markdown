@@ -7,7 +7,7 @@ title: Growing up too fast
 ---
 
 
-I love watching Kavi's expressions. We took the kids to the [Museum of Life and Science](http://www.ncmls.org/) for a birthday party today. He's been
+I love watching Kavi's expressions. We took the kids to the [Museum of Life and Science](https://web.archive.org/web/20090907095315/http://www.ncmls.org/) for a birthday party today. He's been
 there plenty of times, mostly with Mala. I've been there a few times with
 him. It's one of his (and I guess every kid's) favorite places. Each time
 we go, it's a vastly different experience. Everything seems new to him. His

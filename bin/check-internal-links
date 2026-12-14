@@ -1,0 +1,71 @@
+#!/usr/bin/env python3
+"""Check that every internal link and image in the built site exists.
+
+Usage: bin/check-internal-links [SITE_DIR]   (default: public)
+
+Links listed in .link-check-ignore (one per line, # comments) are skipped.
+
+"Internal" means a relative URL or one on kurup.com / kurup.org. External links
+aren't checked (no network). Exits 1 and lists the broken ones if any are found.
+"""
+import html.parser
+import pathlib
+import sys
+import urllib.parse
+
+SITE = pathlib.Path(sys.argv[1] if len(sys.argv) > 1 else "public")
+HOSTS = {"kurup.com", "www.kurup.com", "kurup.org", "www.kurup.org"}
+IGNORE_FILE = pathlib.Path(__file__).resolve().parent.parent / ".link-check-ignore"
+IGNORE = set()
+if IGNORE_FILE.exists():
+    IGNORE = {l.strip() for l in IGNORE_FILE.read_text().splitlines() if l.strip() and not l.startswith("#")}
+
+
+class Links(html.parser.HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.urls = []
+
+    def handle_starttag(self, tag, attrs):
+        for name, value in attrs:
+            if value and ((tag == "a" and name == "href") or (tag in ("img", "script", "source") and name == "src")
+                          or (tag == "link" and name == "href")):
+                self.urls.append(value)
+
+
+def target(page, url):
+    """Path in SITE that URL on PAGE points at, or None if it isn't internal."""
+    u = urllib.parse.urlparse(url.strip())
+    if u.scheme in ("mailto", "javascript", "data", "tel"):
+        return None
+    if u.scheme or u.netloc:
+        if u.hostname not in HOSTS:
+            return None
+    path = urllib.parse.unquote(u.path)
+    if not path:
+        return None  # same-page anchor
+    if path.startswith("/"):
+        return SITE / path.lstrip("/")
+    return page.parent / path
+
+
+def exists(p):
+    return p.is_file() or (p / "index.html").is_file()
+
+
+broken = {}
+pages = sorted(SITE.rglob("*.html"))
+for page in pages:
+    parser = Links()
+    parser.feed(page.read_text(errors="replace"))
+    for url in parser.urls:
+        if url in IGNORE:
+            continue
+        t = target(page, url)
+        if t is not None and not exists(t):
+            broken.setdefault(url, set()).add(str(page.relative_to(SITE).parent))
+
+for url, where in sorted(broken.items()):
+    print(f"BROKEN {url}\n    on {', '.join(sorted(where)[:5])}{' ...' if len(where) > 5 else ''}")
+print(f"{len(pages)} pages checked, {len(broken)} broken internal links")
+sys.exit(1 if broken else 0)

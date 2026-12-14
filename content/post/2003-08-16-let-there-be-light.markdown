@@ -45,4 +45,4 @@ Update:
 =======
 
 - [Satellite pics](http://www.globalsecurity.org/eye/blackout_2003.htm) via [Badgertronics](http://badgertronics.com/blog)
-- [Lots of more interesting stories](http://www.quicktopic.com/23/H/JwZLefNGAwM8/p-1.-1) via [BoingBoing](http://boingboing.net/)
+- [Lots of more interesting stories](https://web.archive.org/web/20190923174117/http://www.quicktopic.com/23/H/JwZLefNGAwM8/p-1.-1) via [BoingBoing](http://boingboing.net/)

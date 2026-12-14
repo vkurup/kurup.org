@@ -7,7 +7,7 @@ title: Is Primary Care Dying?
 ---
 
 
-[Dave referenced an interesting article](http://kurup.org/dave/blog/2006/09/07/primary-care-medicine-perspective) in the NEJM titled ["Primary Care -- Will it Survive?"](http://content.nejm.org/cgi/content/full/355/9/861) These two quotes summarize the problem:
+[Dave referenced an interesting article](https://web.archive.org/web/20061008075336/http://kurup.org/dave/blog/2006/09/07/primary-care-medicine-perspective) in the NEJM titled ["Primary Care -- Will it Survive?"](http://content.nejm.org/cgi/content/full/355/9/861) These two quotes summarize the problem:
 
 > A 2006 report from the Center for Studying Health System Change reveals that from 1995 to 2003, inflation-adjusted income decreased by 7.1 percent for all physicians and by 10.2 percent for primary care physicians. 
 

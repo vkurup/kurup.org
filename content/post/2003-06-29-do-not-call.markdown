@@ -6,7 +6,7 @@ title: Do Not Call
 ---
 
 
-I'm going to sign up for the [National Do-Not-Call Registry](http://donotcall.gov/), but I'm not sure that it's going to reduce the number of calls I get. Look at the [exemption list](http://www.ftc.gov/bcp/conline/pubs/alerts/dncalrt.htm#Exceptions):  
+I'm going to sign up for the [National Do-Not-Call Registry](http://donotcall.gov/), but I'm not sure that it's going to reduce the number of calls I get. Look at the [exemption list](https://web.archive.org/web/20030621140801/http://www.ftc.gov/bcp/conline/pubs/alerts/dncalrt.htm#Exceptions):  
 
 > Exempt businesses include: 
 > - long-distance phone companies

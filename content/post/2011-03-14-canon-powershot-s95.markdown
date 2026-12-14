@@ -32,10 +32,10 @@ advice that will make your pics better.
 
 Here's a few photos from this weekend:
 
-<a href="https://picasaweb.google.com/lh/photo/TdyySSCStWX9lSH_dKxN3Q?feat=embedwebsite"><img src="https://lh4.googleusercontent.com/_CYj0H0Z580E/TXy5NddiijI/AAAAAAAARHU/21IJhXC_EWs/s288/IMG_0049.JPG" height="217" width="288" class="inset"></a>
+<img src="/images/canon-powershot-s95/IMG_0049.JPG" height="217" width="288" class="inset">
 
-<a href="https://picasaweb.google.com/lh/photo/DeM3swXvx3RfiHQbA3Qsgg?feat=embedwebsite"><img src="https://lh6.googleusercontent.com/_CYj0H0Z580E/TXy5KXZokrI/AAAAAAAARHE/XvA4Mxi7yUE/s288/IMG_0027.JPG" height="216" width="288" class="inset"></a>
+<img src="/images/canon-powershot-s95/IMG_0027.JPG" height="216" width="288" class="inset">
 
-<a href="https://picasaweb.google.com/lh/photo/v64vudaGJbWeRJEr2gU67A?feat=embedwebsite"><img src="https://lh6.googleusercontent.com/_CYj0H0Z580E/TXy5RdfwFNI/AAAAAAAARHw/544mk4kmOYU/s288/IMG_0077.JPG" height="216" width="288" class="inset"></a>
+<img src="/images/canon-powershot-s95/IMG_0077.JPG" height="216" width="288" class="inset">
 
-<a href="https://picasaweb.google.com/lh/photo/vbtjr_1y8AwbRfWE_NlQvA?feat=embedwebsite"><img src="https://lh6.googleusercontent.com/_CYj0H0Z580E/TXy5Sh_fYaI/AAAAAAAARH4/ZMqv4xXsqeE/s288/IMG_0081.JPG" height="216" width="288" class="inset"></a>
+<img src="/images/canon-powershot-s95/IMG_0081.JPG" height="216" width="288" class="inset">

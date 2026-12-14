@@ -15,7 +15,7 @@ I was honored to to give my
 ["Emacs for Python Programming"](https://speakerdeck.com/vkurup/emacs-for-python-programming)
 talk at the inaugural [PyCarolinas](http://pycarolinas.org)
 conference. The conference was a huge success in every way, thanks to
-the efforts of [Calvin Spealman](http://www.ironfroggy.com/), et. al.
+the efforts of [Calvin Spealman](https://web.archive.org/web/20120928015334/http://www.ironfroggy.com/), et. al.
 I promised that I would post my Emacs setup, so here it is.
 
 ## Step 0: Prerequisites ##
@@ -78,7 +78,7 @@ that your new virtualenv is activated
 
 ## Step 4: Install Pymacs ##
 
-[Pymacs](http://pymacs.progiciels-bpi.ca/index.html) is a really cool
+[Pymacs](https://web.archive.org/web/20121125170758/http://pymacs.progiciels-bpi.ca/index.html) is a really cool
 piece of software that sets up a 2 way communication between Emacs and
 Python, allowing you to control Emacs with python commands rather than
 elisp commands. It requires a python piece (`Pymacs.py`) and an Emacs
@@ -145,7 +145,7 @@ is there now (6.0.10), so I recommend that you manually download and
 install the latest stable version (6.0.12). I'll update this post once
 a stable working version gets uploaded to
 [Marmalade](http://marmalade-repo.org/) or
-[Melpa](http://melpa.milkbox.net/).
+[Melpa](https://web.archive.org/web/20121005151207/http://melpa.milkbox.net/).
 
 ```bash
 vinod:~$ cd ~/.emacs.d/$USER
@@ -264,15 +264,15 @@ projectile, but there are many other options, some lightweight
 
 I gleaned knowledge from all of the following, in no particular order.
 
-- [Using Pymacs and virtualenv together (slacy.com)](http://slacy.com/blog/2011/03/pymacs-ropemacs-and-virtualenv-all-at-the-same-time/)
-- [Using Ropemacs for autocompletion (yilmazhuseyin.com)](http://www.yilmazhuseyin.com/blog/dev/emacs-setup-python-development/)
+- [Using Pymacs and virtualenv together (slacy.com)](https://web.archive.org/web/20130513055526/http://slacy.com/blog/2011/03/pymacs-ropemacs-and-virtualenv-all-at-the-same-time/)
+- [Using Ropemacs for autocompletion (yilmazhuseyin.com)](https://web.archive.org/web/20120914075336/http://www.yilmazhuseyin.com/blog/dev/emacs-setup-python-development/)
 - [How to use Rope to automatically change virtualenv for you](http://stackoverflow.com/questions/2855378/ropemacs-usage-tutorial/2858148#2858148)
 - [Ropemacs and virtualenv (almostobsolete.net)](http://almostobsolete.net/rope-and-virtualenv.html)
 - [The post that turned me on to pycomplete.el (rwdev.eu)](http://www.rwdev.eu/articles/emacspyeng)
 - [Perfect Python Environment (2009)](http://hide1713.wordpress.com/2009/01/30/setup-perfect-python-environment-in-emacs/)
 - [Lot's of great 'advanced-beginner' emacs tips](http://www.masteringemacs.org/articles/2010/10/04/beginners-guide-to-emacs/)
-- [Using python.el rather than python-mode.el](http://blog.cou929.nu/setting-up-python-environment-on-emacs)
-- [Using IPython, pylookup and more (pedrokroger.net)](http://pedrokroger.net/2010/07/configuring-emacs-as-a-python-ide-2/) - I need to look into this post some more.
+- [Using python.el rather than python-mode.el](https://web.archive.org/web/20130525175535/http://blog.cou929.nu/setting-up-python-environment-on-emacs)
+- [Using IPython, pylookup and more (pedrokroger.net)](https://web.archive.org/web/20120913065013/http://pedrokroger.net/2010/07/configuring-emacs-as-a-python-ide-2/) - I need to look into this post some more.
 - [EmacsWiki Python Page](http://emacswiki.org/emacs/PythonProgrammingInEmacs)
 - [Python.el, ropemacs, and a little django tip at the end](http://www.saltycrane.com/blog/2010/05/my-emacs-python-environment/)
 - [Virtualenv.el (something similar is included in python-mode.el](https://github.com/aculich/virtualenv.el)
@@ -280,11 +280,11 @@ I gleaned knowledge from all of the following, in no particular order.
   Looks promising, just wish there was some documentation on how to
   use it.
 - [Emacs for Cocoa Development](http://borkware.com/rants/emacs-dev/) - OK, not at all related to python, but some great insight from an Emacs (and all-around) wizard. Don't miss the ranting at the end of the page.
-- [Python.el basics](http://jesselegg.com/archives/2010/02/25/emacs-python-programmers-part-1/)
+- [Python.el basics](https://web.archive.org/web/20120717140655/http://jesselegg.com/archives/2010/02/25/emacs-python-programmers-part-1/)
 - [Using PDB in Emacs](http://sunnyeves.blogspot.com/2011/04/debugging-python-on-emacs-ide.html)
 - [Ryan McGuire's .emacs.d](https://github.com/EnigmaCurry/emacs)
-- [AutoComplete for Python (enigmacurry.com)](http://www.enigmacurry.com/2009/01/21/autocompleteel-python-code-completion-in-emacs/)
-- [The original Python IDE post (enigmacurry.com)](http://www.enigmacurry.com/2008/05/09/emacs-as-a-powerful-python-ide/)
+- [AutoComplete for Python (enigmacurry.com)](https://web.archive.org/web/20121227173107/http://www.enigmacurry.com/2009/01/21/autocompleteel-python-code-completion-in-emacs/)
+- [The original Python IDE post (enigmacurry.com)](https://web.archive.org/web/20121102045321/http://www.enigmacurry.com/2008/05/09/emacs-as-a-powerful-python-ide/)
 
 ## Updates ##
 

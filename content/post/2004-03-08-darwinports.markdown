@@ -8,7 +8,7 @@ title: darwinports
 ---
 
 
-In the process of installing Panther from scratch, I decided to use [DarwinPorts](http://darwinports.opendarwin.org/). It's a packaging system for the abundant UNIX [free software](http://www.fsf.org/) available on Mac OS X. I had previously used [Fink](http://fink.sf.net) which, while being an admirable project, seemed a little opaque to me. I never quite knew where data was being installed and which locations were being searched to see if prerequisites were present. Darwinports seems to be a little better at finding programs/libraries that are already installed. I freely admit my ignorance in this matter, though. It may simply be that I understand Darwinports better than I did Fink, but that, in itself is an important criteria.
+In the process of installing Panther from scratch, I decided to use [DarwinPorts](https://web.archive.org/web/20040327085032/http://darwinports.opendarwin.org/). It's a packaging system for the abundant UNIX [free software](http://www.fsf.org/) available on Mac OS X. I had previously used [Fink](http://fink.sf.net) which, while being an admirable project, seemed a little opaque to me. I never quite knew where data was being installed and which locations were being searched to see if prerequisites were present. Darwinports seems to be a little better at finding programs/libraries that are already installed. I freely admit my ignorance in this matter, though. It may simply be that I understand Darwinports better than I did Fink, but that, in itself is an important criteria.
 
 Here are the ports that I currently have installed:
 
@@ -75,7 +75,7 @@ All of the above ports are available from darwinports except offlineimap. I buil
                             install -m 644 -W ${worksrcpath} offlineimap.1
                                     ${destroot}${prefix}/share/man/man1 }
 
-I haven't submitted this to the darwinports project yet because they recommend installing the software on a fresh Mac OS X install to be sure that you've correctly specified any dependencies. I haven't had time to do that yet. I hope to, though, because I find the port system to be very intuitive. Building an OpenACS port on Mac OS X seems doable, but I need to look into how upgrades are handled. [Walter McGinnis](http://without.net/wtem) has sent me his instructions for building an OpenACS installation using darwinports, but I think we can make it easier, by building simple Portfiles for each of the required pieces. Here are Walter's detailed instructions:
+I haven't submitted this to the darwinports project yet because they recommend installing the software on a fresh Mac OS X install to be sure that you've correctly specified any dependencies. I haven't had time to do that yet. I hope to, though, because I find the port system to be very intuitive. Building an OpenACS port on Mac OS X seems doable, but I need to look into how upgrades are handled. [Walter McGinnis](https://web.archive.org/web/20030919050032/http://without.net/wtem) has sent me his instructions for building an OpenACS installation using darwinports, but I think we can make it easier, by building simple Portfiles for each of the required pieces. Here are Walter's detailed instructions:
 
     # install darwinports 
     # see instructions on darwinports.com # using openacs-head for server name for convoluted reasons... 

@@ -18,8 +18,8 @@ live on 12/31/2002. It's running on [OpenACS 4](http://openacs.org)
 
 Developing this site using a comprehensive framework like OpenACS was
 certainly overkill. I started by using
-[PHPNuke](http://www.phpnuke.org/),
-[phpwebsite](http://phpwebsite.appstate.edu/) and then
+[PHPNuke](https://web.archive.org/web/20030201165423/http://www.phpnuke.org/),
+[phpwebsite](https://web.archive.org/web/20030206121331/http://phpwebsite.appstate.edu/) and then
 [MovableType](http://www.movabletype.org/). All of them would have
 been fine (as would my old favorite, Frontier). The thing is, none of
 these worked exactly as I want them out-of-the-box and I'd much rather

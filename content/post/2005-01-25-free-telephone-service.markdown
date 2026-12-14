@@ -25,7 +25,7 @@ birddogdigital
 andy and nicci.
 </p>
 <p>
-http://www.bdogd.com (look for the veggies)
+https://web.archive.org/web/20081121143948/http://www.bdogd.com (look for the veggies)
 </p>
 <address class="signature">
 <span class="author">Unregistered Visitor</span>

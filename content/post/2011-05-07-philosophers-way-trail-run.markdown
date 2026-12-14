@@ -29,11 +29,11 @@ finished, but my GPS time was 1:29:09. I think it stops the clock
 whenever it thinks I have stopped and it got really confused on the
 trails. It recorded my final distance as 6.0 miles which is 3.3 miles
 too short. I had suspicions that my earlier trail runs were
-underestimated, but never thought it was this inaccurate. My [B goal](http://www.lovingtherun.com/running-tips/the-a-b-cs) was 1:30 so
+underestimated, but never thought it was this inaccurate. My [B goal](https://web.archive.org/web/20190819212408/http://www.lovingtherun.com/running-tips/the-a-b-cs) was 1:30 so
 I was close and I definitely hit my C goal. 
 
 I'll definitely be doing this run again next year, if I'm free. I'm
 currently posting my runs at [dailymile](http://www.dailymile.com/) (a
 cool site built by two [UW grads](http://onwisconsin.uwalumni.com/departments/ben-weiner-06-and-kelly-korevec-06-partnership-in-motion/)),
-so [follow me](http://www.dailymile.com/people/vkurup) there!
+so [follow me](https://web.archive.org/web/20121005053359/http://www.dailymile.com/people/vkurup) there!
 

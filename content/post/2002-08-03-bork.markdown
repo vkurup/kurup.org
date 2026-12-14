@@ -6,4 +6,4 @@ title: Bork!!!!
 ---
 
 
-I'm on the [Bork Team](http://www.kurup.org/images/med-bork-team.jpg) - no relation to [Bork Log](http://badgertronics.com/blog) or [Borkware](http://borkware.com), of course... :-)
+I'm on the [Bork Team](/images/med-bork-team.jpg) - no relation to [Bork Log](http://badgertronics.com/blog) or [Borkware](http://borkware.com), of course... :-)

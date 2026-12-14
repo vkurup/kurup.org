@@ -42,7 +42,7 @@ for later reading. I use the [Instafetch](http://market.android.com/search?q=ins
 [\[J\]ournal Watch](http://jwatch.org). Phew! At least one site relevant
 to my day job!
 
-[\[K\]urup.org](http://kurup.org). The most amazing site on the internet.
+[\[K\]urup.org](/). The most amazing site on the internet.
 
 [\[L\]loogg](http://lloogg.com). `tail -f access.log` for the web
 
@@ -57,7 +57,7 @@ occasionally for toys.
 [Duke \[O\]utlook](http://owa.dm.duke.edu). My new work webmail. Outlook
 2010 == HIT's idea of modern.
 
-[\[P\]icasaweb](http://picasaweb.google.com). Pictures of the cutest
+[\[P\]icasaweb](https://web.archive.org/web/20130525025223/http://picasaweb.google.com). Pictures of the cutest
 kids in the world.
 
 \[Q\]. This space for rent.

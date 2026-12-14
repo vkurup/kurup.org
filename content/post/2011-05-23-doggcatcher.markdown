@@ -10,8 +10,8 @@ title: Doggcatcher
 I talked yesterday about how I didn't like the Google Listen podcast
 client. I did a little Googling and found a nice solution (somewhat
 ironic, in an Alanis Morrissette kinda way):
-[Doggcatcher](http://www.doggcatcher.com/). It costs $6.99 and I spent
-an extra $3.99 for [Presto Sound Library](https://market.android.com/details?id=com.aocate.presto)
+[Doggcatcher](https://web.archive.org/web/20110622050640/http://www.doggcatcher.com/). It costs $6.99 and I spent
+an extra $3.99 for [Presto Sound Library](https://web.archive.org/web/20111201212109/https://market.android.com/details?id=com.aocate.presto)
 which allows you to speed up the podcasts a little. Sorry Merlin! (He
 hates when people do this). Doggcatcher seems to do everything I
 mentioned as requirements in yesterday's post. I also like that it

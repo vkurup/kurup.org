@@ -6,7 +6,7 @@ title: Summer Reunion
 ---
 
 
-Ooops - I just realized that I forgot to link to the [pics from our Reunion](http://kurup.org/photo/album?album_id=7436) back in August. At least I got them posted before the end of the year.
+Ooops - I just realized that I forgot to link to the [pics from our Reunion](https://web.archive.org/web/20060425162129/http://kurup.org/photo/album?album_id=7436) back in August. At least I got them posted before the end of the year.
 
 <div id="comment-box">
 <h2>Comments from old site</h2>

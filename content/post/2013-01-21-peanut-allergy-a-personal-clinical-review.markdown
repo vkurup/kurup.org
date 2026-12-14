@@ -90,7 +90,7 @@ doses should be left at daycare facilities and schools. All caregivers
 should be comfortable giving an epi-pen injection and this should be
 provided at the first sign of a systemic allergic reaction. Waiting to
 give diphenhydramine or other therapies a "chance to work" can be
-dangerous. Follow a [Food Allergy Action Plan](http://www.foodallergy.org/files/media/food-allergy-action-plan/FAAP.pdf)
+dangerous. Follow a [Food Allergy Action Plan](https://web.archive.org/web/20120603150330/http://www.foodallergy.org/files/media/food-allergy-action-plan/FAAP.pdf)
 Over 80% of people who died from allergic reactions were not given
 appropriate instructions on how to prevent future reactions. Most
 mortality occurs because of late treatment. If you take one thing away

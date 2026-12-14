@@ -41,7 +41,7 @@ Woah, that worked! Sure, it took 3+ hours to run ANALYZE, but wow. So, why isn't
 automatically doing this for us. (I mean it has the phrase 'auto' in its name!!!)
 
 I've found this great article on 
-[autovacuum basics](https://blog.2ndquadrant.com/autovacuum-tuning-basics/) which led me to do this query:
+[autovacuum basics](https://web.archive.org/web/20181213221651/https://blog.2ndquadrant.com/autovacuum-tuning-basics/) which led me to do this query:
 
 ```sql
 db=> select relname, n_live_tup, last_autoanalyze from pg_stat_all_tables where relname like 'voter_%';

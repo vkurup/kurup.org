@@ -22,7 +22,7 @@ after warranty expiration:
 Mine failed 15 months after it's arrival on my doorstep. Conspiracy?
 
 Anyway, it served me well for 15 months, but I decided to go with the
-[SMC Barricade Wireless Broadband Router](http://www.applelinks.com/reviews/barricade.shtml) for my next
+[SMC Barricade Wireless Broadband Router](https://web.archive.org/web/20011117164443/http://www.applelinks.com/reviews/barricade.shtml) for my next
 basestation. It has 3 wired ports, acts as a print server and has a
 greater range (although that's not really too important in my shoebox
 here). It'll be here sometime next week.

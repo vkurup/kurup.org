@@ -9,7 +9,7 @@ title: Open Source Medicine
 ---
 
 
-I wrote up a [little intro piece on the use of open source software in medical applications (PDF)](http://kurup.org/files/OpenSourceMedicine.pdf). HTML below...
+I wrote up a [little intro piece on the use of open source software in medical applications (PDF)](https://web.archive.org/web/20061008125549/http://kurup.org/files/OpenSourceMedicine.pdf). HTML below...
 
 Improving the communication of patient information is the key to
 improving healthcare quality and efficiency. In most health care
@@ -209,7 +209,7 @@ problems.
 
 - Bruegger BP, Dal Molin J. *Open Source – Open Content – A Perfect Match for Sustainable Development.* PowerPoint Slideshow
 
-- Carnall D. [*Open Source Software in Healthcare*](http://www.carnall.demon.co.uk/OpSrcHth.htm)
+- Carnall D. [*Open Source Software in Healthcare*](https://web.archive.org/web/20021010111957/http://www.carnall.demon.co.uk/OpSrcHth.htm)
 
 - Carnall D. [*Vital Signs*](http://www.linuxuser.co.uk/articles/issue15/lu15-Real_Life_Linux-Vital_signs.pdf) LinuxUser. October 2001
 
@@ -217,7 +217,7 @@ problems.
 
 - Carnall D. *Medical software's free future.* BMJ 2000; 321:976.
 
-- Cook B. [*Wipeout: Lessons on protecting Web-based EMR data.*](http://www.ama-assn.org/sci-pubs/amnews/pick_02/bisa0819.htm) AMNews. 8/19/2002. 
+- Cook B. [*Wipeout: Lessons on protecting Web-based EMR data.*](https://web.archive.org/web/20021121182416/http://www.ama-assn.org/sci-pubs/amnews/pick_02/bisa0819.htm) AMNews. 8/19/2002. 
 
 - Johnson DL. [*Open Source Medical Information Management.*](http://lorenzo.uwstout.edu/QQMIM/qq4.html)
 
@@ -229,7 +229,7 @@ problems.
 
 ## Links: General Medical Informatics:
 
-- [Handbook of Medical Informatics](http://www.mihandbook.stanford.edu/handbook/home.htm)
+- [Handbook of Medical Informatics](https://web.archive.org/web/20021214001811/http://www.mihandbook.stanford.edu/handbook/home.htm)
 
 - [International Medical Informatics Association](http://www.imia.org/)
 
@@ -247,14 +247,14 @@ problems.
 
 ## Links: Open Source Medical Projects:
 
-- [An up-to-date list of projects is maintained here](http://www.linuxmednews.com/linuxmednews/LMNProjects/Projects/folder_contents)
+- [An up-to-date list of projects is maintained here](https://web.archive.org/web/20030109082907/http://www.linuxmednews.com/linuxmednews/LMNProjects/Projects/folder_contents)
 
 - [VISTA – Veteran Administrations comprehensive healthcare software](http://www.hardhats.org/)
 
 - [GEHR (Good Electronic Health Record)](http://www.gehr.org/)
 
-- [OIO (Open Infrastructure for Outcomes)](http://www.txoutcome.org/)
+- [OIO (Open Infrastructure for Outcomes)](https://web.archive.org/web/20021127013219/http://www.txoutcome.org/)
 
-- [OpenEMed](http://www.openemed.org/)
+- [OpenEMed](https://web.archive.org/web/20021123113511/http://www.openemed.org/)
 
 Last Modified: 9/19/02

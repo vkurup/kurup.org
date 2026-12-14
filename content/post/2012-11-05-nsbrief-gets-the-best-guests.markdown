@@ -9,14 +9,14 @@ title: NSBrief gets the best guests
 
 
 I'm not an OS X programmer, but I've really enjoyed 2 recent episodes
-of the [NSBrief](http://nsbrief.com/) podcast. First was [Mark Dalrymple's interview](http://nsbrief.com/59-mark-dalrymple). Here was
+of the [NSBrief](https://web.archive.org/web/20121107221838/http://nsbrief.com/) podcast. First was [Mark Dalrymple's interview](https://web.archive.org/web/20140130112839/http://nsbrief.com/59-mark-dalrymple). Here was
 my 140 character description:
 
-<blockquote class="twitter-tweet"><p>So much geeky fun in @<a href="https://twitter.com/borkware">borkware</a>'s interview. AOLserver, dtrace, OpenDoc, MPW, need I go on? <a href="http://t.co/JWPPvfaa" title="http://nsbrief.com/59-mark-dalrymple">nsbrief.com/59-mark-dalrym…</a></p>&mdash; Vinod Kurup (@vkurup) <a href="https://twitter.com/vkurup/status/235907385997262848" data-datetime="2012-08-16T01:14:38+00:00">August 16, 2012</a></blockquote>
+<blockquote class="twitter-tweet"><p>So much geeky fun in @<a href="https://web.archive.org/web/20130620165646/https://twitter.com/borkware">borkware</a>'s interview. AOLserver, dtrace, OpenDoc, MPW, need I go on? <a href="http://t.co/JWPPvfaa" title="https://web.archive.org/web/20140130112839/http://nsbrief.com/59-mark-dalrymple">nsbrief.com/59-mark-dalrym…</a></p>&mdash; Vinod Kurup (@vkurup) <a href="https://twitter.com/vkurup/status/235907385997262848" data-datetime="2012-08-16T01:14:38+00:00">August 16, 2012</a></blockquote>
 <script src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
 
 Today, I listened to
-[Mark Aufflick's interview](http://nsbrief.com/62-mark-aufflick) where
+[Mark Aufflick's interview](https://web.archive.org/web/20140130143432/http://nsbrief.com/62-mark-aufflick) where
 he talks eloquently about starting your own business. I love the
 perspective he had on his first business and how shutting it down gave
 him the necessary (though painful) experience to make his current

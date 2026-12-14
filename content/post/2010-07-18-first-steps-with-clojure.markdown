@@ -18,7 +18,7 @@ no idea what has been changed in 1.1 or 1.2, but I'm going to try to get
 along using 1.0.0 and update only if I need to for a specific reason.
 
 I then read through the
-[tutorial for non-lisp programmers](http://www.moxleystratton.com/article/clojure/for-non-lisp-programmers),
+[tutorial for non-lisp programmers](https://web.archive.org/web/20100714093027/http://www.moxleystratton.com/article/clojure/for-non-lisp-programmers),
 which succinctly describes the basics of the language.[^1] Everything in
 lisp is either an atom or a list. Atoms include numbers, booleans, strings,
 symbols, keywords and the nil value. Lists (delimited by parentheses `()`)

@@ -19,7 +19,7 @@ Or so I thought. The stocks that I own are thinly traded - they're small and unk
      <th>Reason for sell</th> 
 </tr> 
 <tr class="list-odd"> 
-    <td>Duckwall-ALCO Stores ([DUCK](http://finance.yahoo.com/q?s=DUCK))</td>
+    <td>Duckwall-ALCO Stores (<a href="https://web.archive.org/web/20050328085902/http://finance.yahoo.com/q?s=DUCK">DUCK</a>)</td>
     <td>2/1/2005</td>
     <td>14.25%</td>
     <td>Quarterly loss on top of TTM loss</td>
@@ -35,57 +35,57 @@ Here's how the rest of my portfolio is doing as of 11/30/05
     <th>Total Return (so far)</th>
 </tr>
 <tr> 
-     <td>Deswell Industries ([DSWL](http://finance.yahoo.com/q?s=DSWL))</td>
+     <td>Deswell Industries (<a href="https://web.archive.org/web/20050405080652/http://finance.yahoo.com/q?s=DSWL">DSWL</a>)</td>
      <td>9/20/2004</td>
      <td>7.52%</td>
 </tr>
 <tr class="list-odd">
-    <td>Patrick Industries ([PATK](http://finance.yahoo.com/q?s=PATK))</td>
+    <td>Patrick Industries (<a href="https://web.archive.org/web/20050528071446/http://finance.yahoo.com/q?s=PATK">PATK</a>)</td>
     <td>2/1/2005</td>
     <td>6.14%</td>
 </tr>
 <tr>
-    <td>Outlook Group ([OUTL](http://finance.yahoo.com/q?s=OUTL))</td>
+    <td>Outlook Group (<a href="https://web.archive.org/web/20050906170811/http://finance.yahoo.com/q?s=OUTL">OUTL</a>)</td>
     <td>2/1/2005</td>
     <td>79.51%</td>
 </tr>  
 <tr>
-    <td>All American Semiconductor ([SEMI](http://finance.yahoo.com/q?s=SEMI))</td>  
+    <td>All American Semiconductor (<a href="https://web.archive.org/web/20050908104005/http://finance.yahoo.com/q?s=SEMI">SEMI</a>)</td>  
     <td>2/1/2005</td>
     <td>-25.48%</td>
 </tr>  
 <tr class="list-odd"> 
-    <td>Cobra Electronics ([COBR](http://finance.yahoo.com/q?s=COBR))</td>  
+    <td>Cobra Electronics (<a href="https://web.archive.org/web/20050528073302/http://finance.yahoo.com/q?s=COBR">COBR</a>)</td>  
     <td>2/1/2005</td>  
     <td>43.24%</td> 
 </tr>  
 <tr> 
-     <td>StarTek Inc.([SRT](http://finance.yahoo.com/q?s=SRT))</td>  
+     <td>StarTek Inc.(<a href="https://web.archive.org/web/20060108124315/http://finance.yahoo.com/q?s=SRT">SRT</a>)</td>  
      <td>8/2/2005</td>  
      <td>20.10%</td> 
 </tr>  
 <tr class="list-odd"> 
-    <td>Blair Corp. ([BL](http://finance.yahoo.com/q?s=BL))</td>  
+    <td>Blair Corp. (<a href="https://web.archive.org/web/20051221162435/http://finance.yahoo.com/q?s=BL">BL</a>)</td>  
     <td>8/4/2005</td>  
     <td>-6.51%</td> 
 </tr>  
 <tr> 
-     <td>Communication Systems Inc. ([JCS](http://finance.yahoo.com/q?s=JCS))</td>  
+     <td>Communication Systems Inc. (<a href="https://web.archive.org/web/20060108165803/http://finance.yahoo.com/q?s=JCS">JCS</a>)</td>  
      <td>8/4/2005</td>  
      <td>10.65%</td> 
 </tr>  
 <tr class="list-odd"> 
-    <td>Kimball International Inc. ([KBALB](http://finance.yahoo.com/q?s=KBALB))</td>  
+    <td>Kimball International Inc. (<a href="https://web.archive.org/web/20051226103837/http://finance.yahoo.com/q?s=KBALB">KBALB</a>)</td>  
     <td>11/8/2005</td>  
     <td>-1.82%</td> 
 </tr>  
 <tr> 
-     <td>McRae Industries ([MRI-A](http://finance.yahoo.com/q?s=MRI-A))</td>  
+     <td>McRae Industries (<a href="https://web.archive.org/web/20060329063321/http://finance.yahoo.com/q?s=MRI-A">MRI-A</a>)</td>  
      <td>11/8/2005</td>  
      <td>0.53%</td> 
 </tr>  
 <tr class="list-odd"> 
-    <td>Champion Industries ([CHMP](http://finance.yahoo.com/q?s=CHMP))</td> 
+    <td>Champion Industries (<a href="https://web.archive.org/web/20051227072052/http://finance.yahoo.com/q?s=CHMP">CHMP</a>)</td> 
     <td>11/16/2005</td>  
     <td>-1.17%</td> 
 </tr>  

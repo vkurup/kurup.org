@@ -39,7 +39,7 @@ list and pick about 3-5 things that I want to get done the next day. I
 tag those with the 'today' tag and then the next morning I look at
 that list and start working on those things before doing anything
 else. I've heard this
-[trick](http://gettingresults.com/wiki/The_Rule_of_3) from a lot of
+[trick](https://web.archive.org/web/20121012020901/http://gettingresults.com/wiki/The_Rule_of_3) from a lot of
 people before, so I don't remember who I heard it from first.
 
 So far it's been effective for me. The problem always starts again

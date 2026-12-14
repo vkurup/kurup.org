@@ -37,12 +37,12 @@ studies are much better, but these numbers strike me as significant.
 
 Given this new data, I would strongly favor using aspirin in most
 people once they hit those age cutoffs (45 & 55), which for me is
-pretty soon. Calculate your [cardiovascular risk](http://hp2010.nhlbihin.net/atpiii/calculator.asp). If your risk
+pretty soon. Calculate your [cardiovascular risk](https://web.archive.org/web/20110106224850/http://hp2010.nhlbihin.net/atpiii/calculator.asp). If your risk
 is any more than 10% or so, I would recommend taking an aspirin daily,
 possibly even if it's lower. The reasons that I would recommend not
 taking an aspirin are if you have frequent stomach ulcers, previous
 severe bleeding, or if you're taking blood thinners or high doses of
-NSAIDs (ibuprofen, naproxen). Here's a nice [fact sheet](http://www.ahrq.gov/clinic/cvd/aspprovider.htm) that summarizes
+NSAIDs (ibuprofen, naproxen). Here's a nice [fact sheet](https://web.archive.org/web/20110125182613/http://www.ahrq.gov/clinic/cvd/aspprovider.htm) that summarizes
 what I've just rambled about (Wish I had seen that before I wrote all
 this!)
 

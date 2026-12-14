@@ -17,7 +17,7 @@ export in plenty of formats, possibly too many, for my simple mind. But,
 I've figured it out and have a stable process for getting video from camera
 to youtube.
 
-I have 3 camcorders - a [Flip](http://www.theflip.com/), my Canon digital
+I have 3 camcorders - a [Flip](https://web.archive.org/web/20090921210624/http://www.theflip.com/), my Canon digital
 camera, and a Panasonic DVD camcorder. I can just copy the AVI files
 directly off the Flip and the Canon's SD card. The Panasonic records all of
 the video clips into a single file with a .VRO extension. I found a great

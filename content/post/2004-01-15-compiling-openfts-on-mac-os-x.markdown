@@ -8,7 +8,7 @@ title: Compiling OpenFTS on Mac OS X
 ---
 
 
-It wasn't easy, but I finally got OpenFTS-0.3.2-tcl to compile on Mac OS X (10.2.8). I started by reading the excellent Mac OS X porting guides from [Fink](http://fink.sourceforge.net/doc/porting/basics.php) and [Apple](http://developer.apple.com/documentation/Porting/Conceptual/PortingUnix/intro/chapter_1_section_1.html). Unfortunately, the OpenFTS Makefile and configure scripts aren't standard, so I had to muck around with things alot. Here's the diff:  
+It wasn't easy, but I finally got OpenFTS-0.3.2-tcl to compile on Mac OS X (10.2.8). I started by reading the excellent Mac OS X porting guides from [Fink](http://fink.sourceforge.net/doc/porting/basics.php) and [Apple](https://web.archive.org/web/20040203043440/http://developer.apple.com/documentation/Porting/Conceptual/PortingUnix/intro/chapter_1_section_1.html). Unfortunately, the OpenFTS Makefile and configure scripts aren't standard, so I had to muck around with things alot. Here's the diff:  
 
     diff -U 2 -rbB Search-OpenFTS-tcl-0.3.2/aolserver/Makefile  Search-OpenFTS-tcl-0.3.2-vk/aolserver/Makefile 
     --- Search-OpenFTS-tcl-0.3.2/aolserver/Makefile	Tue Nov 19 14:24:44 2002 
@@ -72,7 +72,7 @@ OK, from apple dev docs:
 option is not supported, so you should use libtool (or use ld
 directly) instead. Shared libraries in Mac OS X may be different from
 those you are accustomed to on other platforms. See <a
-href="http://developer.apple.com/documentation/Porting/Conceptual/PortingUnix/compiling/chapter_4_section_7.html#//apple_ref/doc/uid/TP30001003-CH206-TPXREF103">&#8220;Dynamic
+href="https://web.archive.org/web/20040103070222/http://developer.apple.com/documentation/Porting/Conceptual/PortingUnix/compiling/chapter_4_section_7.html#//apple_ref/doc/uid/TP30001003-CH206-TPXREF103">&#8220;Dynamic
 Libraries and Plug-ins&#8221;</a>.</dd>
 </dl>
 <p>Don't know how to fix this in this case, though.</p>

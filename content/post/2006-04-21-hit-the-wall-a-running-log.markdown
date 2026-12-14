@@ -19,10 +19,10 @@ day, I noticed the original timestamp on one of the source files:
 **September 21, 2003** Yikes! That's 2 and a half years ago. Enough is
 enough &mdash; it's time to let this baby free...
 
-[Hit The Wall](http://kurup.org/run) is officially version 0.2 and
+[Hit The Wall](https://web.archive.org/web/20090107043536/http://kurup.org/run) is officially version 0.2 and
 available for free use by anyone who wants to keep track of their
-running. Feel free to look through [my real log (read-only)](http://kurup.org/run/log/log?runner_id=16832) or
-[demorunner's fake log (read-write)](http://kurup.org/run/log/log?runner_id=63350) to try it
+running. Feel free to look through [my real log (read-only)](https://web.archive.org/web/20060628223048/http://kurup.org/run/log/log?runner_id=16832) or
+[demorunner's fake log (read-write)](https://web.archive.org/web/20060628223101/http://kurup.org/run/log/log?runner_id=63350) to try it
 out.
 
 <div id="comment-box">

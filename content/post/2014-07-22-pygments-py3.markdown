@@ -39,7 +39,7 @@ sure why it was silent, but I eventually was able to force it to show me an erro
 ```
 
 Professor Google tells me that this happens when you try to
-[run the pygments.rb library in a Python 3 environment](https://github.com/tmm1/pygments.rb/issues/45).
+[run the pygments.rb library in a Python 3 environment](https://web.archive.org/web/20150210065009/https://github.com/tmm1/pygments.rb/issues/45).
 (pygments.rb is a Ruby wrapper around the Python Pygments library). The fix is to run the code in a
 Python2 virtualenv. I guess the last time I updated my blog, Arch still had Python2 as the system
 default. No, I don't want to check how long ago that was.

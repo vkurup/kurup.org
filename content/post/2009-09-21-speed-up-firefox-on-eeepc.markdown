@@ -7,7 +7,7 @@ title: Speed up Firefox on eeepc
 
 
 I'm too weak to lug around my monstrous 7 pound laptop, so I bought a
-[netbook](http://eeepc.asus.com/global/product1000.html). It's an eeepc
+[netbook](https://web.archive.org/web/20090830054032/http://eeepc.asus.com/global/product1000.html). It's an eeepc
 1000 and I love it. I use it for everything, except for processing the
 kids' videos and photos. I still use the desktop for that.
 

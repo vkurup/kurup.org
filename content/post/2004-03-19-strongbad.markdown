@@ -6,4 +6,4 @@ title: Strongbad
 ---
 
 
-Strongbad's [100th email](http://www.homestarrunner.com/sbemailahundred.html)
+Strongbad's [100th email](https://web.archive.org/web/20040317204725/http://www.homestarrunner.com/sbemailahundred.html)
