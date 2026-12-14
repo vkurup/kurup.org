@@ -60,7 +60,8 @@ Tasks:
 - [x] `vk/blog-copy-review`: copy the current book review to the clipboard as plain
       text ending in "Originally posted at <link>", for pasting into a book site
       (see #5).
-- [ ] Maybe: trim the category list (~25 in common use, a long tail of single uses).
+- [x] Trim the category list: 26 duplicate, typo and one-off categories merged into
+      bigger ones (189 → 163), old category URLs redirect (`content/categories/*/_index.md`).
 
 Done: `vk/blog-set-mastodon` (sets the `mastodon:` front matter from a toot URL),
 2026-12-12. Tested on "Mandatory AI Post".
@@ -121,9 +122,7 @@ page load **8.8 s**, First Contentful Paint **3.6 s**, LCP 1.4 s, CLS 0.
 HTML weight is small (post 14 KB, home 36 KB).
 
 Tasks:
-- [ ] Setup: a **read-only, expiring Cloudflare token** (Account Analytics: Read only),
-      kept outside the repo. Query with `curl` + the GraphQL Analytics API for
-      before/after numbers with bots filtered out.
+- [x] ~~Cloudflare API token for before/after numbers~~: skipped; Lighthouse is enough.
 - [x] Lighthouse baseline (mobile and desktop) on the home page and a post.
 - [x] Copy the theme into the repo; fix deprecation warnings; upgrade Hugo to
       the current version and update the pin in the workflow.
@@ -134,7 +133,7 @@ Tasks:
 - [x] Replace the Fork Awesome icon font (32 KB CSS + webfont, ~5 icons) with inline SVG.
 - [ ] Remove unused CSS.
 - [x] Sidebar/social changes above. Pinboard widget kept for now.
-- [ ] Review the subtitle ("Hospitalist/programmer in search of the meaning of life").
+- [x] Review the subtitle ("Hospitalist/programmer in search of the meaning of life"): kept.
 - [x] Open Graph and Twitter card tags (link previews on Mastodon).
 - [x] RSS: full content, correct links, `<link rel="alternate">` in `<head>`.
 - [x] Mobile layout and accessibility check.
@@ -146,16 +145,16 @@ Tasks:
 - [x] Lighthouse after the changes (local, mobile):
       home perf 95 → 97, a11y 73 → 95, weight 28 MB → 640 KB;
       post perf 93 → 97, a11y 76 → 100, best practices 79 → 96, 1.2 MB → 270 KB.
-- [ ] Cloudflare before/after numbers (needs the token above).
-- [ ] Decide: Cloudflare bot settings (e.g. block AI crawlers)?
-- [ ] Decide: keep Cloudflare Web Analytics?
+- [x] Block AI training crawlers: `static/robots.txt` (a request, not enforced).
+      Cloudflare's "Block AI bots" would need kurup.com proxied, which it isn't.
+- [x] Decide: keep Cloudflare Web Analytics? Yes (2026-12-13).
 
 ## 5. Syndication
 
 Decided:
 - **Mastodon, by hand:** after a post is live, toot about it in your own words,
   then `M-x vk/blog-set-mastodon` with the toot URL. The post footer shows "Discuss
-  this post on Mastodon" (`themes/vinod/layouts/partials/post_footer.html`). This
+  this post on Mastodon" (`themes/kurup/layouts/partials/post_footer.html`). This
   replaces comments.
 - **Book reviews:** paste them by hand using `vk/blog-copy-review` (#2). New
   reviews only, no backfill. **Which site is undecided:**

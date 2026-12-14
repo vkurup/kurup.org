@@ -2,7 +2,7 @@
 categories:
 - friends
 - family
-- babies
+- baby
 - wedding
 date: '2006-09-05T00:00:00'
 title: 3 weddings, 5 babies, 2 graduations and a dog

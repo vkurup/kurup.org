@@ -1,7 +1,7 @@
 ---
 categories:
 - writing
-- instrospection
+- life
 comments: true
 date: '2013-01-15T14:45:09'
 title: Writing paralysis

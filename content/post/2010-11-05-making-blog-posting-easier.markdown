@@ -1,8 +1,7 @@
 ---
 categories:
-- elisp
-- programming
 - emacs
+- programming
 date: '2010-11-05T07:15:32'
 title: Making blog posting easier
 ---

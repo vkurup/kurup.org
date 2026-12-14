@@ -1,6 +1,6 @@
 ---
 categories:
-- fun
+- funny
 - music
 date: '2006-01-12T00:00:00'
 permalink: /blog/2006/01/12/mr-songflower-man

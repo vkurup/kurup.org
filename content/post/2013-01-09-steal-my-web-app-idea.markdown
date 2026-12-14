@@ -1,7 +1,7 @@
 ---
 categories:
 - web
-- idea
+- ideas
 comments: true
 date: '2013-01-09T22:00:01'
 title: Steal My Web App Idea

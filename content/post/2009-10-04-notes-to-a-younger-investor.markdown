@@ -1,7 +1,6 @@
 ---
 categories:
 - investing
-- finances
 - stocks
 date: '2009-10-04T00:00:00'
 title: Notes to a younger investor

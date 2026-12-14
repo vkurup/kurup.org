@@ -1,6 +1,5 @@
 ---
-categories:
-- uncategorized
+categories: []
 date: '2003-07-12T00:00:00'
 title: marriage 'tames' genius
 ---

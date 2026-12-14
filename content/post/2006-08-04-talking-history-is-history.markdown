@@ -1,7 +1,7 @@
 ---
 categories:
 - interesting
-- podcast
+- podcasts
 - favorite
 - history
 date: '2006-08-04T00:00:00'
