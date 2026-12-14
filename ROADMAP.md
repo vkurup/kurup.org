@@ -131,7 +131,7 @@ Tasks:
 - [x] Fonts: self-host or drop Google Fonts (Quattrocento ×2, render-blocking);
       delete unused `static/fonts` (1.5 MB PT Sans, probably unused).
 - [x] Replace the Fork Awesome icon font (32 KB CSS + webfont, ~5 icons) with inline SVG.
-- [ ] Remove unused CSS.
+- [x] Remove unused CSS (107 selectors; theme CSS 40 → 31 KB, 8.1 → 6.7 KB gzipped).
 - [x] Sidebar/social changes above. Pinboard widget kept for now.
 - [x] Review the subtitle ("Hospitalist/programmer in search of the meaning of life"): kept.
 - [x] Open Graph and Twitter card tags (link previews on Mastodon).
