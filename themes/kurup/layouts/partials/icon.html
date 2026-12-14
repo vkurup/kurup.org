@@ -1,0 +1,4 @@
+{{/* Inline SVG icon from data/icons.json (paths from Fork Awesome, SIL OFL 1.1 / MIT).
+     Usage: {{ partial "icon.html" (dict "name" "github" "size" "1.33em") }} */}}
+{{ $i := index hugo.Data.icons .name }}
+<svg class="icon icon-{{ .name }}" viewBox="0 -1536 {{ $i.w }} 1792" width="{{ default "1em" .size }}" height="{{ default "1em" .size }}" fill="currentColor" aria-hidden="true" focusable="false"><path transform="scale(1,-1)" d="{{ $i.d }}"/></svg>

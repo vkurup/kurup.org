@@ -1,0 +1,34 @@
+<!-- Pagination partial for index -->
+<!-- Modified tpl/template_embedded.go -->
+
+<!-- default pagination.html creates <ul class="pagination"> and then a list of
+     links for counters, forward and backward while Octopress uses
+     <div class="pagination"> and links inside-->
+
+{{ $pag := $.Paginator }}
+{{ if gt $pag.TotalPages 1 }}
+<div class="pagination">
+
+  {{ with $pag.First }}
+  <!-- if you prefer characters instead use the following line -->
+  <!-- fa-lg is supposedly dynamic size. You can use fa-1x to fa-5x and probably even more, check http://fontawesome.io -->
+  <a href="{{ .URL }}" aria-label="First" class="label-pagination">{{ partial "icon.html" (dict "name" "angle-double-left" "size" "1.33em") }}</a>
+  {{ end }}
+
+  {{ if $pag.HasPrev }}
+  <a href="{{ if $pag.HasPrev }}{{ $pag.Prev.URL }}{{ end }}" aria-label="Previous" class="label-pagination">{{ partial "icon.html" (dict "name" "angle-left" "size" "1.33em") }}</a>
+  {{ end }}
+
+  {{ range $pag.Pagers }}
+  {{ end }}
+
+  {{ if $pag.HasNext }}
+  <a href="{{ if $pag.HasNext }}{{ $pag.Next.URL }}{{ end }}" aria-label="Next" class="label-pagination">{{ partial "icon.html" (dict "name" "angle-right" "size" "1.33em") }}</a>
+  {{ end }}
+
+  {{ with $pag.Last }}
+  <a href="{{ .URL }}" aria-label="Last">{{ partial "icon.html" (dict "name" "angle-double-right" "size" "1.33em") }}</a>
+  {{ end }}
+
+</div>
+{{ end }}

@@ -33,14 +33,9 @@
       <a class="basic-alignment right" href="{{ .Permalink }}" title="{{ .LinkTitle }}">{{ .LinkTitle }}</a>
     {{ end }}
   </p>
-  {{ with .Params.mastodon }}
-    <p class="meta discuss">
-      <a href="{{ . }}">Discuss this post on Mastodon</a>
-    </p>
-  {{ end }}
-  {{ if .Site.DisqusShortname }}
-    {{ if not (eq .Params.comments false) }}
-      {{ partial "disqus.html" . }}
-    {{ end }}
-  {{ end }}
+  <p class="meta discuss">
+    {{ with .Params.mastodon }}<a href="{{ . }}">Discuss this post on Mastodon</a> or reply{{ else }}Reply{{ end }}
+    <a href="mailto:{{ .Site.Params.email }}?subject={{ printf "Re: %s" .Title }}">by email</a>
+  </p>
+  {{ partial "comments_archive.html" . }}
 </footer>

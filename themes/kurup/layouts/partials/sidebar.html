@@ -1,0 +1,82 @@
+<!-- To modify sidebar width check the css file lines 757 and 765 (for large screens) -->
+
+<aside class="sidebar thirds">
+  <section class="first odd">
+
+    {{ with .Site.Params.sidebarHeader }}
+    <h1>{{ . | markdownify }}</h1>
+    {{ end }}
+
+    <p>
+      {{ with .Site.Params.sidebarText }}
+      {{ . | markdownify }}
+      {{ end }}
+    </p>
+  </section>
+
+  <!-- Sidebar profile links (icons: partials/icon.html) -->
+  <ul class="sidebar-nav">
+    <li class="sidebar-nav-item">
+      {{ with .Site.Params.github }}<a href="{{ . }}" title="GitHub" aria-label="GitHub">{{ partial "icon.html" (dict "name" "github" "size" "3em") }}</a>{{ end }}
+      {{ with .Site.Params.mastodon }}<a rel="me" href="{{ .url }}" title="Mastodon {{ .handle }}" aria-label="Mastodon">{{ partial "icon.html" (dict "name" "mastodon" "size" "3em") }}</a>{{ end }}
+    </li>
+  </ul>
+
+  <!-- Sidebar menu - items are read from the config file
+       first we check if it is enabled in config file and then start adding items.
+       if Site.Params.sidebarNewWindow exists and is set to true then open these links in a new window -->
+
+  {{ with .Site.Params.sidebarMenuEnabled }}
+  {{ if eq . true }}
+  <section class="odd">
+    {{ with $.Site.Params.sidebarMenuHeader }}
+    <h1>{{ . }}</h1>
+    {{ end }}
+    {{ range $.Site.Menus.sidebar }}
+    <li>
+      <a href="{{ .URL | absURL }}" title="{{ .Name }}" {{ if eq $.Site.Params.sidebarNewWindow true }} target="_blank" {{ end }}>{{ .Name }}</a>
+    </li>
+    {{ end }}
+  </section>
+  {{ end }}
+  {{ end }}
+
+  <!-- Add recent posts - limit is .Site.Params.sidebarRecentLimit - example copied from https://gohugo.io/templates/go-templates/ -->
+  <!-- Only display this section if sideBarRecentLimit is not zero -->
+  {{ with .Site.Params.sidebarRecentLimit }}
+  {{ if not (eq . 0) }}
+  <section class="even">
+    <h1>Recent Posts</h1>
+    <ul id="recent_posts">
+      {{ $pages := where $.Site.Pages "Type" "post" }}
+      {{ range first . $pages }}
+      {{ if .IsPage }}
+      <li class="post">
+        <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+      </li>
+      {{ end }}
+      {{ end }}
+    </ul>
+  </section>
+  {{ end }}
+  {{ end }}
+
+  <section class="odd">
+    <h1>My Pinboard</h1>
+    <ul id="pinboard_linkroll"><li>Fetching linkroll...</li></ul>
+    <p><a href="http://pinboard.in/u:vkurup">My Pinboard Bookmarks &raquo;</a></p>
+  </section>
+  <script type="text/javascript">
+  var linkroll = 'pinboard_linkroll'; //id target for pinboard list
+  var pinboard_user = "vkurup"; //id target for pinboard list
+  var pinboard_count = 10; //id target for pinboard list
+  (function(){
+    var pinboardInit = document.createElement('script');
+    pinboardInit.type = 'text/javascript';
+    pinboardInit.async = true;
+    pinboardInit.src = '/js/pinboard.js';
+    document.getElementsByTagName('head')[0].appendChild(pinboardInit);
+  })();
+  </script>
+
+</aside>

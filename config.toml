@@ -1,10 +1,9 @@
 baseURL = "https://kurup.com/"
-languageCode = "en-us"
+locale = "en-US"
 title = "Vinod Kurup"
-theme = ["vinod", "Hugo-Octopress"]
+theme = "kurup"
 pygmentscodefences = true
 pygmentsStyle = "solarized-dark"
-disqusShortname = "vkurup"
 
 [author]
   name = "Vinod Kurup, MD"
@@ -15,20 +14,20 @@ disqusShortname = "vkurup"
 
 [params]
   author = "Vinod Kurup, MD"
+  email = "vinod@kurup.com"  # "Reply by email" link under each post
   truncate = false
   description = "Inside Vinod Kurup's brain"
-  googleAnalytics = "UA-79447-1"
   searchEngineURL = "https://www.google.com/search"
   subtitle = "Hospitalist/programmer in search of the meaning of life"
   rss = true
-  remoteFonts = true
   customCSS = ["/css/vinod.css"]
   sidebarRecentLimit = 20
   # sidebar links
   github = "https://github.com/vkurup/"
-  twitter = "https://twitter.com/vkurup/"
-  keybase = "https://keybase.io/vkurup/"
-  stackoverflow = "https://stackoverflow.com/users/347942"
+  # One place to change if the account moves to a self-hosted server.
+  [params.mastodon]
+    handle = "@vkurup@mastodon.social"
+    url = "https://mastodon.social/@vkurup"
 
 [[menu.main]]
   Name = "Blog"

@@ -174,3 +174,23 @@ a.label:focus {
   content: '';
 }
 /* pinboard - end */
+
+/* inline SVG icons (themes/kurup/layouts/partials/icon.html) */
+.icon { vertical-align: -0.125em; }
+.sidebar-nav { list-style: none; margin: 0; padding: 0; }
+.sidebar-nav-item { display: flex; gap: 0.6em; align-items: center; }
+.sidebar-nav-item a { color: inherit; line-height: 0; }
+.sidebar-nav-item svg { display: block; }
+
+/* Archived comments: old OpenACS ones (in post bodies) and Disqus ones (partials/comments_archive.html) */
+#comment-box { margin-top: 2em; }
+#comment-box .one-comment { border-top: 1px solid #ddd; padding: 0.8em 0 0.2em; }
+#comment-box .signature { font-style: normal; font-size: 0.85em; color: #777; margin: 0.4em 0; }
+#comment-box .signature .author { font-weight: bold; color: #444; margin-right: 0.5em; }
+#comment-box .signature .reply-to { margin-right: 0.5em; }
+
+/* Readable post dates/meta (was #aaa on #f8f8f8, 2.2:1 contrast) */
+article header p, article header p.meta, article > footer p.meta { color: #6b6b6b; }
+
+/* Saved tweets (formerly the tweet shortcode) */
+blockquote.tweet { border-left: 3px solid #1d9bf0; padding-left: 1em; font-style: normal; }
