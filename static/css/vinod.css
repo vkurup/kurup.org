@@ -85,12 +85,10 @@ body>div {
     background: #fff6d9 top left;
     border-bottom: 1px solid #bfbfbf
 }
-.sans,
 body>header h2,
 article header p.meta,
 article>footer,
 #content .blog-index footer,
-/*html .gist .gist-file .gist-meta,*/
 #blog-archives a.category,
 #blog-archives time,
 aside.sidebar section,
