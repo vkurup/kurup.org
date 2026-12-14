@@ -1,0 +1,3 @@
+#!/bin/sh
+# Enabled with: git config core.hooksPath .githooks
+exec bin/check-file-sizes --staged

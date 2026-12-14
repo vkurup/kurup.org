@@ -27,6 +27,8 @@ jobs:
           wget -q -O hugo.deb "https://github.com/gohugoio/hugo/releases/download/v${HUGO_VERSION}/hugo_extended_${HUGO_VERSION}_linux-amd64.deb"
           sudo dpkg -i hugo.deb
           hugo version
+      - name: Check file sizes
+        run: bin/check-file-sizes
       - name: Build
         run: hugo --destination public
       - name: Check internal links

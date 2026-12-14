@@ -1,0 +1,81 @@
+#!/usr/bin/env python3
+"""Refuse oversized files and photos that carry GPS data.
+
+    bin/check-file-sizes            check every file tracked in git
+    bin/check-file-sizes --staged   check files staged for commit (pre-commit hook)
+
+Limits: images 500 KB, anything else 5 MB. A JPEG with GPS EXIF data
+fails at any size. Fix photos with bin/shrink-images, which resizes them
+and strips their metadata.
+
+Uses only the standard library, so it runs in CI without installs.
+"""
+import struct
+import subprocess
+import sys
+
+IMAGE_LIMIT = 500 * 1024
+FILE_LIMIT = 5 * 1024 * 1024
+IMAGE_EXTS = ('.jpg', '.jpeg', '.png', '.gif', '.webp', '.heic', '.avif', '.tif', '.tiff')
+GPS_IFD_TAG = 0x8825
+
+
+def git(*args):
+    return subprocess.run(['git', *args], check=True, capture_output=True).stdout
+
+
+def has_gps(data):
+    """True if a JPEG's EXIF block points to a GPS section."""
+    if data[:2] != b'\xff\xd8':
+        return False
+    i = 2
+    while i + 4 <= len(data) and data[i] == 0xFF:
+        marker, length = data[i + 1], struct.unpack('>H', data[i + 2:i + 4])[0]
+        if marker == 0xDA:  # start of image data: no more metadata
+            return False
+        seg = data[i + 4:i + 2 + length]
+        if marker == 0xE1 and seg[:6] == b'Exif\x00\x00':
+            tiff = seg[6:]
+            end = '<' if tiff[:2] == b'II' else '>'
+            try:
+                ifd = struct.unpack(end + 'I', tiff[4:8])[0]
+                count = struct.unpack(end + 'H', tiff[ifd:ifd + 2])[0]
+                for n in range(count):
+                    entry = ifd + 2 + 12 * n
+                    if struct.unpack(end + 'H', tiff[entry:entry + 2])[0] == GPS_IFD_TAG:
+                        return True
+            except struct.error:
+                return False
+        i += 2 + length
+    return False
+
+
+def main():
+    staged = '--staged' in sys.argv[1:]
+    if staged:
+        paths = git('diff', '--cached', '--name-only', '--diff-filter=ACMR', '-z').split(b'\0')
+        read = lambda p: git('show', ':' + p)
+    else:
+        paths = git('ls-files', '-z').split(b'\0')
+        read = lambda p: open(p, 'rb').read()
+
+    problems = []
+    for raw in filter(None, paths):
+        path = raw.decode()
+        data = read(path)
+        is_image = path.lower().endswith(IMAGE_EXTS)
+        limit = IMAGE_LIMIT if is_image else FILE_LIMIT
+        if len(data) > limit:
+            problems.append(f'{path}: {len(data) // 1024} KB (limit {limit // 1024} KB)')
+        if path.lower().endswith(('.jpg', '.jpeg')) and has_gps(data):
+            problems.append(f'{path}: contains GPS location data')
+
+    if problems:
+        print('File check failed:', *problems, sep='\n  ', file=sys.stderr)
+        print('\nShrink photos and strip their metadata with: bin/shrink-images FILE...', file=sys.stderr)
+        return 1
+    return 0
+
+
+if __name__ == '__main__':
+    sys.exit(main())

@@ -124,21 +124,29 @@ Tasks:
 - [ ] Setup: a **read-only, expiring Cloudflare token** (Account Analytics: Read only),
       kept outside the repo. Query with `curl` + the GraphQL Analytics API for
       before/after numbers with bots filtered out.
-- [ ] Lighthouse baseline (mobile and desktop) on the home page and a post.
-- [ ] Copy the theme into the repo; fix deprecation warnings; upgrade Hugo to
+- [x] Lighthouse baseline (mobile and desktop) on the home page and a post.
+- [x] Copy the theme into the repo; fix deprecation warnings; upgrade Hugo to
       the current version and update the pin in the workflow.
-- [ ] Remove Google Analytics.
-- [ ] Archive Disqus comments, then remove Disqus.
-- [ ] Fonts: self-host or drop Google Fonts (Quattrocento ×2, render-blocking);
+- [x] Remove Google Analytics.
+- [x] Archive Disqus comments, then remove Disqus.
+- [x] Fonts: self-host or drop Google Fonts (Quattrocento ×2, render-blocking);
       delete unused `static/fonts` (1.5 MB PT Sans, probably unused).
-- [ ] Replace the Fork Awesome icon font (32 KB CSS + webfont, ~5 icons) with inline SVG.
+- [x] Replace the Fork Awesome icon font (32 KB CSS + webfont, ~5 icons) with inline SVG.
 - [ ] Remove unused CSS.
-- [ ] Sidebar/social changes above; review the subtitle ("Hospitalist/programmer
-      in search of the meaning of life").
-- [ ] Open Graph and Twitter card tags (link previews on Mastodon).
-- [ ] RSS: full content, correct links, `<link rel="alternate">` in `<head>`.
-- [ ] Mobile layout and accessibility check.
-- [ ] Lighthouse + Cloudflare after the changes; record the results here.
+- [x] Sidebar/social changes above. Pinboard widget kept for now.
+- [ ] Review the subtitle ("Hospitalist/programmer in search of the meaning of life").
+- [x] Open Graph and Twitter card tags (link previews on Mastodon).
+- [x] RSS: full content, correct links, `<link rel="alternate">` in `<head>`.
+- [x] Mobile layout and accessibility check.
+- [x] Shrink the 14 oversized photos (34.6 MB → 4.1 MB, GPS stripped); originals
+      removed from git history (master force-pushed 2026-12-13).
+- [x] Guard against new big files: `bin/check-file-sizes` (images > 500 KB, other
+      files > 5 MB, JPEGs with GPS) runs as a pre-commit hook and in CI;
+      `bin/shrink-images` fixes photos.
+- [x] Lighthouse after the changes (local, mobile):
+      home perf 95 → 97, a11y 73 → 95, weight 28 MB → 640 KB;
+      post perf 93 → 97, a11y 76 → 100, best practices 79 → 96, 1.2 MB → 270 KB.
+- [ ] Cloudflare before/after numbers (needs the token above).
 - [ ] Decide: Cloudflare bot settings (e.g. block AI crawlers)?
 - [ ] Decide: keep Cloudflare Web Analytics?
 

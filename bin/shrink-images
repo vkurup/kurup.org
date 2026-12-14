@@ -1,0 +1,33 @@
+#!/usr/bin/env python3
+"""Make photos web-sized, in place: at most 1600 px on the long side,
+rotated upright, all metadata (EXIF, GPS) removed.
+
+    bin/shrink-images static/images/new-photo.jpg [more files...]
+
+Needs Pillow (pip install pillow).
+"""
+import os
+import sys
+
+from PIL import Image, ImageOps
+
+MAX_SIDE = 1600
+
+
+def shrink(path):
+    before = os.path.getsize(path)
+    with Image.open(path) as im:
+        im = ImageOps.exif_transpose(im)  # apply the camera's rotation before dropping EXIF
+        im.thumbnail((MAX_SIDE, MAX_SIDE))
+        if path.lower().endswith(('.jpg', '.jpeg')):
+            im.convert('RGB').save(path, 'JPEG', quality=82, optimize=True, progressive=True)
+        else:
+            im.save(path, optimize=True)
+    print(f'{path}: {before // 1024} KB -> {os.path.getsize(path) // 1024} KB')
+
+
+if __name__ == '__main__':
+    if len(sys.argv) < 2:
+        sys.exit(__doc__)
+    for p in sys.argv[1:]:
+        shrink(p)
