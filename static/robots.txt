@@ -1,0 +1,21 @@
+# Search engines are welcome. Crawlers that collect pages to train AI models are not.
+# This is a request: the major AI companies honor it, rogue scrapers don't.
+
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: anthropic-ai
+User-agent: CCBot
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: meta-externalagent
+User-agent: Bytespider
+User-agent: cohere-training-data-crawler
+User-agent: Diffbot
+User-agent: Timpibot
+User-agent: omgilibot
+Disallow: /
+
+User-agent: *
+Allow: /
+
+Sitemap: https://kurup.com/sitemap.xml
